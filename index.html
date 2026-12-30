@@ -1,0 +1,3244 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>浸信會呂明才小學 45周年：重建呂小大作戰</title>
+<style>
+  :root {
+    --blue-900: #1e3a8a;
+    --blue-700: #1d4ed8;
+    --blue-600: #2563eb;
+    --blue-500: #3b82f6;
+    --blue-100: #dbeafe;
+    --sky-50: #f0f9ff;
+    --sky-100: #e0f2fe;
+    --gold-600: #d97706;
+    --gold-500: #f59e0b;
+    --gold-400: #fbbf24;
+    --gold-100: #fef3c7;
+    --green-600: #059669;
+    --green-500: #10b981;
+    --green-100: #d1fae5;
+    --red-600: #dc2626;
+    --red-500: #ef4444;
+    --red-100: #fee2e2;
+    --purple-600: #7c3aed;
+    --purple-100: #ede9fe;
+    --slate-900: #0f172a;
+    --slate-700: #334155;
+    --slate-500: #64748b;
+    --slate-200: #e2e8f0;
+    --slate-100: #f1f5f9;
+    --surface: #ffffff;
+    --shadow-sm: 0 2px 6px rgba(30, 58, 138, 0.08);
+    --shadow-md: 0 6px 18px rgba(30, 58, 138, 0.12);
+    --shadow-lg: 0 14px 36px rgba(15, 23, 42, 0.22);
+    --radius-lg: 20px;
+    --radius-md: 14px;
+    --radius-sm: 10px;
+  }
+
+  * {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0;
+    font-family: "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", "Heiti TC", system-ui, -apple-system, sans-serif;
+    background: linear-gradient(180deg, #dbeafe 0%, #f0f9ff 38%, #fefce8 100%);
+    color: var(--slate-900);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  button, input {
+    font-family: inherit;
+  }
+
+  .hidden { display: none !important; }
+
+  /* Header */
+  .app-header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: linear-gradient(135deg, #1e3a8a 0%, #1d4ed8 55%, #2563eb 100%);
+    color: #fff;
+    padding: 10px 16px;
+    box-shadow: 0 4px 14px rgba(30, 58, 138, 0.25);
+    border-bottom: 3px solid var(--gold-400);
+  }
+  .header-inner {
+    max-width: 1320px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .brand-emblem {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.25));
+  }
+  .brand-title {
+    font-size: 1.12rem;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    line-height: 1.2;
+    color: #fff;
+  }
+  .brand-sub {
+    font-size: 0.78rem;
+    color: #fde68a;
+    font-weight: 600;
+    margin-top: 2px;
+  }
+  .header-progress {
+    flex: 1;
+    min-width: 180px;
+    max-width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .progress-label {
+    font-size: 0.78rem;
+    font-weight: 700;
+    display: flex;
+    justify-content: space-between;
+    color: #fef3c7;
+  }
+  .progress-track {
+    height: 12px;
+    background: rgba(255,255,255,0.22);
+    border-radius: 999px;
+    overflow: hidden;
+    border: 1.5px solid rgba(253,230,138,0.6);
+  }
+  .progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #fbbf24 0%, #34d399 100%);
+    border-radius: 999px;
+    transition: width 0.55s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  .header-actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+  .hdr-btn {
+    border: 1.5px solid rgba(255,255,255,0.35);
+    background: rgba(255,255,255,0.14);
+    color: #fff;
+    padding: 7px 12px;
+    border-radius: 999px;
+    font-size: 0.84rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    transition: transform 0.15s, background 0.15s;
+  }
+  .hdr-btn:hover { background: rgba(255,255,255,0.26); transform: translateY(-1px); }
+  .hdr-btn:active { transform: translateY(0); }
+
+  /* Main wrapper */
+  .container {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 16px;
+  }
+
+  /* SETUP SCREEN */
+  .setup-screen {
+    max-width: 920px;
+    margin: 12px auto 32px;
+    background: var(--surface);
+    border-radius: 26px;
+    box-shadow: var(--shadow-lg);
+    border: 3px solid #bfdbfe;
+    overflow: hidden;
+  }
+  .setup-hero {
+    background: linear-gradient(135deg, #eff6ff 0%, #fef9c3 60%, #fde68a 100%);
+    padding: 24px 24px 18px;
+    text-align: center;
+    border-bottom: 2px dashed #fbbf24;
+    position: relative;
+  }
+  .setup-hero-badge {
+    display: inline-block;
+    background: var(--blue-900);
+    color: #fde68a;
+    padding: 4px 14px;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    margin-bottom: 8px;
+  }
+  .setup-title {
+    font-size: clamp(1.5rem, 3.6vw, 2.2rem);
+    font-weight: 900;
+    color: var(--blue-900);
+    margin: 4px 0 8px;
+  }
+  .setup-story {
+    max-width: 680px;
+    margin: 0 auto;
+    font-size: 0.96rem;
+    line-height: 1.65;
+    color: var(--slate-700);
+    background: rgba(255,255,255,0.78);
+    padding: 10px 16px;
+    border-radius: 14px;
+    border: 1.5px solid #fde68a;
+  }
+  .setup-body {
+    padding: 20px 24px 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .setup-section-title {
+    font-size: 0.95rem;
+    font-weight: 800;
+    color: var(--blue-900);
+    margin: 0 0 10px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .pill-group {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 10px;
+  }
+  .pill-btn {
+    border: 2px solid var(--slate-200);
+    background: #f8fafc;
+    color: var(--slate-700);
+    padding: 11px 12px;
+    border-radius: 14px;
+    cursor: pointer;
+    text-align: center;
+    font-weight: 800;
+    font-size: 0.92rem;
+    transition: all 0.16s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+  }
+  .pill-btn small {
+    font-size: 0.74rem;
+    font-weight: 600;
+    color: var(--slate-500);
+  }
+  .pill-btn:hover { border-color: var(--blue-500); background: var(--sky-50); }
+  .pill-btn.active {
+    border-color: var(--blue-600);
+    background: linear-gradient(180deg, #eff6ff 0%, #dbeafe 100%);
+    color: var(--blue-900);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+  }
+  .pill-btn.active small { color: var(--blue-700); }
+
+  .players-config {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 12px;
+  }
+  .player-setup-card {
+    border: 2px solid var(--slate-200);
+    border-radius: 16px;
+    padding: 12px;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .player-setup-top {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .player-color-dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+  .player-name-input {
+    flex: 1;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 6px 10px;
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: var(--slate-900);
+    min-width: 0;
+  }
+  .player-name-input:focus {
+    outline: none;
+    border-color: var(--blue-500);
+    box-shadow: 0 0 0 3px rgba(59,130,246,0.18);
+  }
+  .avatar-row {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .avatar-opt {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    border: 2px solid #e2e8f0;
+    background: #f8fafc;
+    font-size: 1.15rem;
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+    transition: transform 0.12s, border-color 0.12s;
+  }
+  .avatar-opt.selected {
+    border-color: var(--blue-600);
+    background: var(--blue-100);
+    transform: scale(1.08);
+  }
+  .avatar-opt:disabled { opacity: 0.55; cursor: not-allowed; }
+
+  .start-cta {
+    align-self: center;
+    border: none;
+    background: linear-gradient(135deg, #f59e0b 0%, #ea580c 100%);
+    color: #fff;
+    padding: 15px 42px;
+    border-radius: 999px;
+    font-size: 1.18rem;
+    font-weight: 900;
+    letter-spacing: 0.04em;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(234, 88, 12, 0.35);
+    transition: transform 0.15s, box-shadow 0.15s;
+    margin-top: 6px;
+  }
+  .start-cta:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 12px 24px rgba(234, 88, 12, 0.42); }
+  .start-cta:active { transform: translateY(0) scale(0.99); }
+
+  /* GAME LAYOUT */
+  .game-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.32fr) minmax(340px, 0.95fr);
+    gap: 16px;
+    align-items: start;
+  }
+  @media (max-width: 980px) {
+    .game-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .panel {
+    background: var(--surface);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    border: 2px solid #dbeafe;
+    overflow: hidden;
+  }
+  .panel-header {
+    padding: 11px 16px;
+    background: linear-gradient(90deg, #eff6ff 0%, #fefce8 100%);
+    border-bottom: 2px solid #e0f2fe;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .panel-title {
+    font-size: 0.98rem;
+    font-weight: 800;
+    color: var(--blue-900);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .map-legend {
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: var(--gold-600);
+    background: var(--gold-100);
+    border: 1px solid #fcd34d;
+    padding: 3px 9px;
+    border-radius: 999px;
+  }
+
+  /* BUILD BANNER */
+  .build-banner {
+    background: linear-gradient(90deg, #10b981 0%, #059669 100%);
+    color: #fff;
+    padding: 10px 14px;
+    text-align: center;
+    font-weight: 800;
+    font-size: 0.95rem;
+    animation: pulseBanner 1.2s ease-in-out infinite alternate;
+  }
+  @keyframes pulseBanner {
+    from { filter: brightness(1); }
+    to { filter: brightness(1.08); }
+  }
+
+  /* CAMPUS MAP */
+  .campus-wrap {
+    padding: 14px;
+    background:
+      radial-gradient(circle at 12% 14%, rgba(254, 249, 195, 0.85) 0%, transparent 32%),
+      radial-gradient(circle at 88% 82%, rgba(209, 250, 229, 0.8) 0%, transparent 35%),
+      linear-gradient(180deg, #dcfce7 0%, #bbf7d0 100%);
+    position: relative;
+  }
+  .campus-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .campus-grid.quick-mode {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  @media (max-width: 680px) {
+    .campus-grid, .campus-grid.quick-mode {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+  }
+
+  .building-card {
+    position: relative;
+    border-radius: 16px;
+    border: 2.5px dashed #94a3b8;
+    background: rgba(255, 255, 255, 0.88);
+    padding: 8px 8px 9px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 4px;
+    transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s, background 0.2s;
+    user-select: none;
+    min-height: 132px;
+  }
+  .building-card.special {
+    border-color: var(--gold-500);
+    background: linear-gradient(180deg, #fffbeb 0%, #fef3c7 100%);
+    box-shadow: 0 0 0 2px rgba(251, 191, 36, 0.25);
+  }
+  .building-card.built {
+    border-style: solid;
+    border-color: #2563eb;
+    background: #ffffff;
+    box-shadow: var(--shadow-sm);
+  }
+  .building-card.built.special {
+    border-color: var(--gold-500);
+    background: linear-gradient(180deg, #ffffff 0%, #fffbeb 100%);
+    box-shadow: 0 4px 14px rgba(245, 158, 11, 0.28);
+  }
+  .building-card.selectable {
+    cursor: pointer;
+    border-style: solid;
+    border-color: #10b981;
+    animation: buildGlow 1.1s ease-in-out infinite alternate;
+  }
+  .building-card.selectable:hover {
+    transform: translateY(-4px) scale(1.03);
+    box-shadow: 0 10px 22px rgba(16, 185, 129, 0.35);
+  }
+  .building-card.just-built {
+    animation: popBuild 0.65s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  @keyframes buildGlow {
+    from { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.35); }
+    to { box-shadow: 0 0 0 6px rgba(16, 185, 129, 0.55); }
+  }
+  @keyframes popBuild {
+    0% { transform: scale(0.75); }
+    55% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+  }
+  .special-ribbon {
+    position: absolute;
+    top: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(90deg, #f59e0b 0%, #d97706 100%);
+    color: #fff;
+    font-size: 0.66rem;
+    font-weight: 800;
+    padding: 2px 7px;
+    border-radius: 999px;
+    white-space: nowrap;
+    box-shadow: 0 2px 5px rgba(217,119,6,0.35);
+    z-index: 2;
+  }
+  .owner-badge {
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    padding: 2px 6px;
+    border-radius: 999px;
+    color: #fff;
+    font-size: 0.7rem;
+    font-weight: 800;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    z-index: 2;
+  }
+  .building-svg-box {
+    width: 78px;
+    height: 68px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 4px;
+  }
+  .building-name {
+    font-size: 0.84rem;
+    font-weight: 800;
+    color: var(--slate-900);
+    line-height: 1.25;
+  }
+  .building-status {
+    font-size: 0.68rem;
+    font-weight: 700;
+    color: var(--slate-500);
+  }
+  .building-card.selectable .building-status {
+    color: var(--green-600);
+    font-weight: 800;
+  }
+  .building-card.built .building-status {
+    color: var(--blue-700);
+  }
+
+  .campus-footer-note {
+    margin-top: 10px;
+    text-align: center;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #166534;
+    background: rgba(255,255,255,0.68);
+    padding: 6px 10px;
+    border-radius: 10px;
+  }
+
+  /* RIGHT COLUMN */
+  .side-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  /* SCOREBOARD */
+  .scoreboard {
+    padding: 12px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .player-card {
+    border: 2px solid var(--slate-200);
+    border-radius: 14px;
+    padding: 9px 10px;
+    background: #f8fafc;
+    transition: all 0.2s;
+    position: relative;
+  }
+  .player-card.active {
+    background: #fff;
+    border-width: 2.5px;
+    box-shadow: 0 5px 14px rgba(37, 99, 235, 0.18);
+    transform: translateY(-2px);
+  }
+  .player-card.resting {
+    opacity: 0.8;
+    background: #fef2f2;
+    border-style: dashed;
+  }
+  .p-turn-tag {
+    position: absolute;
+    top: -8px;
+    right: 8px;
+    font-size: 0.65rem;
+    font-weight: 800;
+    padding: 2px 7px;
+    border-radius: 999px;
+    color: #fff;
+  }
+  .p-row-top {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 4px;
+  }
+  .p-avatar {
+    font-size: 1.25rem;
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    display: grid;
+    place-items: center;
+    background: #fff;
+    border: 1.5px solid #cbd5e1;
+    flex-shrink: 0;
+  }
+  .p-name {
+    font-size: 0.88rem;
+    font-weight: 800;
+    color: var(--slate-900);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .p-hearts {
+    font-size: 0.88rem;
+    letter-spacing: 1px;
+    line-height: 1.2;
+    margin-bottom: 4px;
+    min-height: 18px;
+  }
+  .p-hearts.shake { animation: heartShake 0.45s ease; }
+  @keyframes heartShake {
+    0%, 100% { transform: translateX(0); }
+    20%, 60% { transform: translateX(-5px); }
+    40%, 80% { transform: translateX(5px); }
+  }
+  .p-stats {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.78rem;
+    font-weight: 800;
+    color: var(--slate-700);
+  }
+
+  /* STAGE PANEL */
+  .stage-body {
+    padding: 16px;
+    min-height: 360px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    text-align: center;
+  }
+  .turn-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    color: #fff;
+    font-weight: 800;
+    font-size: 0.9rem;
+    box-shadow: var(--shadow-sm);
+  }
+  .stage-instruction {
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: var(--slate-700);
+    line-height: 1.5;
+    max-width: 420px;
+  }
+
+  /* STEP TRACKER */
+  .step-tracker {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    width: 100%;
+    font-size: 0.73rem;
+    font-weight: 800;
+  }
+  .step-chip {
+    padding: 4px 8px;
+    border-radius: 999px;
+    background: var(--slate-100);
+    color: var(--slate-500);
+    border: 1.5px solid var(--slate-200);
+  }
+  .step-chip.active {
+    background: var(--blue-100);
+    color: var(--blue-900);
+    border-color: var(--blue-500);
+  }
+  .step-chip.done {
+    background: var(--green-100);
+    color: var(--green-600);
+    border-color: var(--green-500);
+  }
+
+  /* DICE ARENA */
+  .dice-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin: 4px 0;
+  }
+  .die-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+  }
+  .die-label {
+    font-size: 0.76rem;
+    font-weight: 800;
+    color: var(--slate-500);
+  }
+  .op-die {
+    width: 96px;
+    height: 96px;
+    border-radius: 22px;
+    background: linear-gradient(145deg, #ffffff 0%, #fef3c7 100%);
+    border: 4px solid var(--gold-500);
+    display: grid;
+    place-items: center;
+    font-size: 3.1rem;
+    font-weight: 900;
+    color: var(--blue-900);
+    box-shadow: 0 8px 0 #d97706, 0 12px 22px rgba(217,119,6,0.28);
+    transition: transform 0.2s;
+  }
+  .d10-die {
+    width: 82px;
+    height: 82px;
+    position: relative;
+    display: grid;
+    place-items: center;
+    font-size: 2rem;
+    font-weight: 900;
+    color: #fff;
+    filter: drop-shadow(0 6px 8px rgba(15, 23, 42, 0.25));
+  }
+  .d10-die svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .d10-die span {
+    position: relative;
+    z-index: 2;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.25);
+  }
+  .rolling {
+    animation: diceRoll 0.55s ease-in-out infinite;
+  }
+  @keyframes diceRoll {
+    0% { transform: rotate(0deg) scale(1); }
+    25% { transform: rotate(-16deg) scale(1.09); }
+    50% { transform: rotate(15deg) scale(0.95); }
+    75% { transform: rotate(-10deg) scale(1.06); }
+    100% { transform: rotate(0deg) scale(1); }
+  }
+
+  .rolled-summary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: var(--sky-50);
+    border: 2px solid #bae6fd;
+    padding: 8px 16px;
+    border-radius: 14px;
+    font-size: 1.08rem;
+    font-weight: 900;
+    color: var(--blue-900);
+    flex-wrap: wrap;
+  }
+  .swap-note {
+    font-size: 0.78rem;
+    font-weight: 800;
+    color: #b45309;
+    background: #fef3c7;
+    border: 1px solid #fcd34d;
+    padding: 4px 10px;
+    border-radius: 999px;
+  }
+
+  /* EQUATION & KEYPAD */
+  .equation-card {
+    width: 100%;
+    background: linear-gradient(180deg, #eff6ff 0%, #ffffff 100%);
+    border: 3px solid var(--blue-500);
+    border-radius: 18px;
+    padding: 14px 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  .equation-text {
+    font-size: clamp(1.8rem, 4vw, 2.3rem);
+    font-weight: 900;
+    color: var(--blue-900);
+    letter-spacing: 0.04em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .answer-slot {
+    min-width: 82px;
+    padding: 4px 12px;
+    border-radius: 12px;
+    border: 3px solid var(--gold-500);
+    background: #fffbeb;
+    color: var(--blue-900);
+    text-align: center;
+  }
+  .hint-box {
+    width: 100%;
+    background: #fefce8;
+    border: 1.5px dashed #f59e0b;
+    border-radius: 12px;
+    padding: 8px 10px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #92400e;
+    line-height: 1.5;
+    text-align: left;
+  }
+
+  .keypad {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    width: 100%;
+    max-width: 310px;
+  }
+  .key-btn {
+    border: none;
+    border-radius: 12px;
+    padding: 12px 0;
+    font-size: 1.2rem;
+    font-weight: 900;
+    background: #f1f5f9;
+    color: var(--slate-900);
+    box-shadow: 0 3px 0 #cbd5e1;
+    cursor: pointer;
+    transition: transform 0.08s, box-shadow 0.08s, background 0.1s;
+  }
+  .key-btn:hover:not(:disabled) { background: #e2e8f0; }
+  .key-btn:active:not(:disabled) { transform: translateY(2px); box-shadow: 0 1px 0 #cbd5e1; }
+  .key-btn:disabled { opacity: 0.55; cursor: not-allowed; }
+  .key-btn.clear { background: #fee2e2; color: #b91c1c; box-shadow: 0 3px 0 #fca5a5; font-size: 0.96rem; }
+  .key-btn.submit { background: #10b981; color: #fff; box-shadow: 0 3px 0 #059669; font-size: 0.96rem; }
+
+  /* ACTION BUTTONS */
+  .action-btn {
+    border: none;
+    border-radius: 999px;
+    padding: 12px 26px;
+    font-size: 1rem;
+    font-weight: 900;
+    cursor: pointer;
+    color: #fff;
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+    box-shadow: 0 5px 0 #1e3a8a, 0 8px 16px rgba(30,58,138,0.25);
+    transition: transform 0.12s, box-shadow 0.12s;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+  }
+  .action-btn:hover:not(:disabled) { transform: translateY(-2px); }
+  .action-btn:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 2px 0 #1e3a8a; }
+  .action-btn:disabled { opacity: 0.55; cursor: not-allowed; transform: none; }
+  .action-btn.gold {
+    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+    box-shadow: 0 5px 0 #b45309, 0 8px 16px rgba(217,119,6,0.28);
+  }
+  .action-btn.green {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    box-shadow: 0 5px 0 #047857, 0 8px 16px rgba(5,150,105,0.28);
+  }
+  .action-btn.red {
+    background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+    box-shadow: 0 5px 0 #991b1b, 0 8px 16px rgba(220,38,38,0.28);
+  }
+  .small-link-btn {
+    border: 1.5px solid #cbd5e1;
+    background: #fff;
+    color: var(--blue-700);
+    border-radius: 999px;
+    padding: 4px 11px;
+    font-size: 0.78rem;
+    font-weight: 800;
+    cursor: pointer;
+  }
+
+  /* MONSTER QUESTION */
+  .monster-stage {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+  .monster-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--purple-100);
+    color: var(--purple-600);
+    border: 1.5px solid #c4b5fd;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 800;
+  }
+  .monster-visual-card {
+    width: 100%;
+    background: #f8fafc;
+    border: 2px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 110px;
+  }
+  .monster-q-text {
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--slate-900);
+    line-height: 1.5;
+    text-align: left;
+    width: 100%;
+  }
+  .mcq-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    width: 100%;
+  }
+  .mcq-btn {
+    border: 2px solid #cbd5e1;
+    background: #fff;
+    color: var(--slate-900);
+    border-radius: 14px;
+    padding: 11px 10px;
+    font-size: 0.92rem;
+    font-weight: 800;
+    cursor: pointer;
+    transition: all 0.14s;
+    text-align: center;
+  }
+  .mcq-btn:hover:not(:disabled) {
+    border-color: var(--purple-600);
+    background: var(--purple-100);
+    transform: translateY(-1px);
+  }
+  .mcq-btn.correct {
+    border-color: var(--green-600);
+    background: var(--green-100);
+    color: #065f46;
+  }
+  .mcq-btn.wrong {
+    border-color: var(--red-600);
+    background: var(--red-100);
+    color: #991b1b;
+  }
+  .mcq-btn:disabled { cursor: not-allowed; }
+
+  /* FEEDBACK BOX */
+  .feedback-box {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 16px;
+    font-size: 0.92rem;
+    font-weight: 700;
+    line-height: 1.55;
+    text-align: left;
+    border: 2px solid;
+  }
+  .feedback-box.ok {
+    background: #ecfdf5;
+    border-color: #10b981;
+    color: #065f46;
+  }
+  .feedback-box.err {
+    background: #fef2f2;
+    border-color: #ef4444;
+    color: #991b1b;
+  }
+  .feedback-box.info {
+    background: #eff6ff;
+    border-color: #3b82f6;
+    color: #1e3a8a;
+  }
+
+  /* EVENT LOG */
+  .log-list {
+    padding: 8px 14px 12px;
+    max-height: 132px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .log-item {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--slate-700);
+    background: #f8fafc;
+    border-left: 3.5px solid var(--blue-500);
+    padding: 4px 8px;
+    border-radius: 6px;
+  }
+
+  /* MODALS */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 90;
+    background: rgba(15, 23, 42, 0.58);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    animation: fadeIn 0.2s ease;
+  }
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+  .modal-card {
+    background: #fff;
+    border-radius: 26px;
+    max-width: 520px;
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 24px 22px;
+    text-align: center;
+    box-shadow: var(--shadow-lg);
+    border: 4px solid var(--blue-500);
+    position: relative;
+    animation: popModal 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  .modal-card.angel {
+    border-color: var(--gold-400);
+    background: linear-gradient(180deg, #fffbeb 0%, #ffffff 55%, #eff6ff 100%);
+  }
+  .modal-card.monster {
+    border-color: var(--purple-600);
+    background: linear-gradient(180deg, #f5f3ff 0%, #ffffff 60%);
+  }
+  .modal-card.victory {
+    border-color: var(--gold-500);
+    max-width: 600px;
+    background: linear-gradient(180deg, #fefce8 0%, #ffffff 50%, #eff6ff 100%);
+  }
+  @keyframes popModal {
+    from { transform: scale(0.82); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+  }
+  .modal-title {
+    font-size: 1.45rem;
+    font-weight: 900;
+    color: var(--blue-900);
+    margin: 6px 0 8px;
+  }
+  .modal-text {
+    font-size: 0.96rem;
+    color: var(--slate-700);
+    line-height: 1.65;
+    margin: 0 0 16px;
+  }
+  .angel-float {
+    animation: floatY 2.2s ease-in-out infinite;
+    display: inline-block;
+  }
+  @keyframes floatY {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-9px); }
+  }
+
+  /* Rules list */
+  .rules-list {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 12px 0 18px;
+    font-size: 0.9rem;
+    line-height: 1.55;
+    color: var(--slate-700);
+  }
+  .rule-item {
+    background: #f8fafc;
+    border-radius: 12px;
+    padding: 9px 12px;
+    border-left: 4px solid var(--blue-500);
+  }
+
+  /* Podium */
+  .podium-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 14px 0 18px;
+  }
+  .podium-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 14px;
+    border-radius: 14px;
+    border: 2px solid #e2e8f0;
+    background: #fff;
+    font-weight: 800;
+    gap: 10px;
+  }
+  .podium-row.rank-1 {
+    border-color: #f59e0b;
+    background: linear-gradient(90deg, #fef3c7 0%, #fffbeb 100%);
+    transform: scale(1.02);
+  }
+  .podium-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .podium-right {
+    font-size: 0.85rem;
+    color: var(--slate-700);
+    text-align: right;
+  }
+
+  /* Confetti Canvas */
+  #confettiCanvas {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 120;
+  }
+</style>
+</head>
+<body>
+
+<canvas id="confettiCanvas"></canvas>
+
+<!-- HEADER -->
+<header class="app-header">
+  <div class="header-inner">
+    <div class="brand">
+      <svg class="brand-emblem" viewBox="0 0 64 64" aria-label="浸信會呂明才小學 45周年校徽">
+        <defs>
+          <linearGradient id="embGold" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#fde68a"/>
+            <stop offset="100%" stop-color="#f59e0b"/>
+          </linearGradient>
+        </defs>
+        <path d="M32 3 L56 12 L52 38 C49 50 40 57 32 61 C24 57 15 50 12 38 L8 12 Z" fill="#1e3a8a" stroke="url(#embGold)" stroke-width="4"/>
+        <path d="M32 10 L50 17 L47 36 C44 45 38 51 32 54 C26 51 20 45 17 36 L14 17 Z" fill="#2563eb" stroke="#93c5fd" stroke-width="1.2"/>
+        <rect x="30" y="13" width="4" height="15" rx="1" fill="#fde68a"/>
+        <rect x="25" y="17" width="14" height="3.8" rx="1" fill="#fde68a"/>
+        <text x="32" y="42" text-anchor="middle" font-size="18" font-weight="900" fill="#fde68a">45</text>
+        <text x="32" y="51" text-anchor="middle" font-size="6.2" font-weight="800" fill="#ffffff">BLMCPS</text>
+      </svg>
+      <div>
+        <div class="brand-title">重建呂小大作戰 · 45周年數學棋盤</div>
+        <div class="brand-sub">浸信會呂明才小學 ｜ 校訓：培仁牧愛</div>
+      </div>
+    </div>
+
+    <div class="header-progress hidden" id="headerProgressWrap">
+      <div class="progress-label">
+        <span>校園重建進度</span>
+        <span id="progressText">0 / 12</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+    </div>
+
+    <div class="header-actions">
+      <button class="hdr-btn" id="soundToggleBtn" type="button" title="開關音效">🔊 音效開</button>
+      <button class="hdr-btn" id="rulesBtn" type="button">📖 規則</button>
+      <button class="hdr-btn hidden" id="restartBtn" type="button">🔄 重新開始</button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <!-- SETUP SCREEN -->
+  <section class="setup-screen" id="setupScreen">
+    <div class="setup-hero">
+      <div class="setup-hero-badge">🎉 浸信會呂明才小學 45周年校慶數學棋盤設計比賽</div>
+      <h1 class="setup-title">重建呂小大作戰！</h1>
+      <p class="setup-story">
+        糟糕了！在 <strong>45周年「星航嘉年華」</strong>前夕，數學小怪獸把呂小校園弄得亂七八糟！<br>
+        各位小二建築師請同心協力，擲骰解開算術題、擊退怪獸，一棟一棟重建校園。<br>
+        全部建築完成後，<strong>建造最多建築物的同學</strong>就會榮獲「<strong>呂小45周年超級建築師</strong>」稱號！
+      </p>
+    </div>
+
+    <div class="setup-body">
+      <div>
+        <div class="setup-section-title">1️⃣ 選擇遊戲人數</div>
+        <div class="pill-group" id="modeGroup">
+          <button class="pill-btn active" data-mode="1p" type="button">1人挑戰<small>對戰 Tobot 智能機械人</small></button>
+          <button class="pill-btn" data-mode="2p" type="button">2人對戰<small>雙人輪流擲骰</small></button>
+          <button class="pill-btn" data-mode="3p" type="button">3人對戰<small>三人同樂競賽</small></button>
+          <button class="pill-btn" data-mode="4p" type="button">4人對戰<small>全家齊齊玩</small></button>
+        </div>
+      </div>
+
+      <div>
+        <div class="setup-section-title">2️⃣ 選擇校園規模與難度</div>
+        <div class="pill-group">
+          <button class="pill-btn active" data-size="12" type="button" id="size12Btn">完整校園（12棟）<small>8棟普通 + 4棟⭐特別建築</small></button>
+          <button class="pill-btn" data-size="8" type="button" id="size8Btn">快速模式（8棟）<small>5棟普通 + 3棟⭐特別建築</small></button>
+          <button class="pill-btn active" data-diff="standard" type="button" id="diffStdBtn">標準小二模式<small>兩位數±(可過百) / 1位數×</small></button>
+          <button class="pill-btn" data-diff="easy" type="button" id="diffEasyBtn">100以內輕鬆模式<small>加法和≤99，練習更自信</small></button>
+        </div>
+      </div>
+
+      <div>
+        <div class="setup-section-title">3️⃣ 設定建築師名稱與頭像（每位初始 ❤️❤️❤️❤️❤️ 5點生命）</div>
+        <div class="players-config" id="playersConfig"></div>
+      </div>
+
+      <button class="start-cta" id="startGameBtn" type="button">🚀 開始重建呂小！</button>
+    </div>
+  </section>
+
+  <!-- GAME SCREEN -->
+  <section class="game-grid hidden" id="gameScreen">
+    <!-- LEFT: CAMPUS MAP -->
+    <div class="panel">
+      <div class="panel-header">
+        <div class="panel-title">🏫 浸信會呂明才小學 45周年校園地圖</div>
+        <div class="map-legend">⭐ 特別建築 → 召喚守護天使加血</div>
+      </div>
+      <div class="build-banner hidden" id="buildBanner">🏗️ 答對了！請點選一塊尚未重建的建築空地進行建造！</div>
+      <div class="campus-wrap">
+        <div class="campus-grid" id="campusGrid"></div>
+        <div class="campus-footer-note">
+          「培仁牧愛」· 團結一心，同賀呂小45周年校慶！
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: SCOREBOARD + STAGE + LOG -->
+    <div class="side-stack">
+      <div class="panel">
+        <div class="panel-header">
+          <div class="panel-title">🏆 建築師排行榜</div>
+          <span id="roundLabel" style="font-size:0.78rem;font-weight:800;color:#2563eb;">第 1 回合</span>
+        </div>
+        <div class="scoreboard" id="scoreboard"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <div class="panel-title" id="stageTitle">🎲 行動舞台</div>
+          <button class="small-link-btn hidden" id="hintToggleBtn" type="button">💡 提示</button>
+        </div>
+        <div class="stage-body" id="stageBody"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-header">
+          <div class="panel-title">📜 校園重建紀錄</div>
+        </div>
+        <div class="log-list" id="logList"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- MONSTER INTRO MODAL -->
+<div class="modal-backdrop hidden" id="monsterModal">
+  <div class="modal-card monster">
+    <div id="monsterModalSvg"></div>
+    <div class="monster-badge" id="monsterModalTag" style="margin-top:6px;">⚠️ 怪獸來襲！</div>
+    <h2 class="modal-title" id="monsterModalName">怪獸出現了！</h2>
+    <p class="modal-text" id="monsterModalDesc"></p>
+    <button class="action-btn red" id="monsterStartBtn" type="button">⚔️ 迎戰怪獸！</button>
+  </div>
+</div>
+
+<!-- ANGEL BLESSING MODAL -->
+<div class="modal-backdrop hidden" id="angelModal">
+  <div class="modal-card angel">
+    <div class="angel-float" id="angelModalSvg"></div>
+    <h2 class="modal-title" style="color:#b45309;">✨ 守護天使降臨祝福！</h2>
+    <p class="modal-text" id="angelModalDesc"></p>
+    <div id="angelRewardPill" style="display:inline-block;background:#fef3c7;border:2px solid #f59e0b;color:#92400e;font-weight:900;padding:8px 18px;border-radius:999px;margin-bottom:16px;font-size:1.05rem;"></div><br>
+    <button class="action-btn gold" id="angelCloseBtn" type="button">🙏 感謝天使祝福！</button>
+  </div>
+</div>
+
+<!-- RULES MODAL -->
+<div class="modal-backdrop hidden" id="rulesModal">
+  <div class="modal-card">
+    <h2 class="modal-title">📖 遊戲規則說明</h2>
+    <div class="rules-list">
+      <div class="rule-item"><strong>🎯 勝利目標：</strong>所有建築物重建完成後，建造<strong>最多建築物</strong>的玩家獲勝！（同分時先比較 <strong>呂明才星星幣</strong>，再比較剩餘 ❤️ 生命值。）</div>
+      <div class="rule-item"><strong>🎲 每回合步驟：</strong><br>
+        1. 先擲 <strong>運算符號骰</strong>（+ 加、− 減、× 乘）。<br>
+        2. 若擲出 <strong>+ 或 −</strong>：連續擲 <strong>兩次「兩顆10面骰」</strong>（十位1–9、個位0–9）組成兩個兩位數！（減法若小於後數會自動互換為大數減細數）<br>
+        3. 若擲出 <strong>×</strong>：連續擲 <strong>兩次「一顆10面骰」</strong>（1–9）組成兩個一位數。</div>
+      <div class="rule-item"><strong>🏗️ 答題賞罰：</strong>答對可得 <strong>+1 星星幣</strong> 並<strong>建造1棟建築</strong>！答錯扣 <strong>1 顆 ❤️</strong>；若生命值歸零，須到醫療室休息 1 回合（下回合自動回復至 3 顆 ❤️）。</div>
+      <div class="rule-item"><strong>👾 怪獸突襲：</strong>當校園已建成至少 1 棟建築時，部分回合會遇上怪獸，需挑戰小二數學專題：<strong>長度與距離量度</strong>、<strong>時間與日曆</strong> 或 <strong>香港硬幣／鈔票概念</strong>。成功擊退怪獸可獲得 <strong>+1 星星幣</strong>（<strong>不會額外獲得建屋權</strong>）；答錯不會扣 ❤️，但會被怪獸<strong>破壞 1 棟已建成的建築</strong>！不論勝負，解決怪獸後仍須回到原本回合<strong>照常擲骰答題建屋</strong>。</div>
+      <div class="rule-item"><strong>😇 守護天使祝福：</strong>成功建造 <strong>⭐ 特別建築</strong>（校慶大禮堂、呂小綠洲、數智創知館、星航嘉年華舞台），會召喚天使送上祝福，<strong>回復 +1 顆 ❤️</strong>（滿血則改贈 +1 額外星星幣）！</div>
+    </div>
+    <button class="action-btn" id="rulesCloseBtn" type="button">知道了，繼續玩！</button>
+  </div>
+</div>
+
+<!-- VICTORY MODAL -->
+<div class="modal-backdrop hidden" id="victoryModal">
+  <div class="modal-card victory">
+    <div style="font-size:3.2rem;line-height:1.1;">🏆🎉🏫</div>
+    <h2 class="modal-title" style="color:#1e3a8a;font-size:1.7rem;">45周年校園重建成功！</h2>
+    <p class="modal-text" id="victoryHeadline" style="font-weight:800;color:#b45309;font-size:1.08rem;"></p>
+    <div class="podium-list" id="podiumList"></div>
+    <p class="modal-text" style="font-size:0.86rem;">
+      感謝每一位小二建築師的努力與愛心！<br>
+      祝 <strong>浸信會呂明才小學 45周年生日快樂</strong> · 「培仁牧愛」💖
+    </p>
+    <button class="action-btn gold" id="playAgainBtn" type="button">🔄 再玩一次！</button>
+  </div>
+</div>
+
+<script>
+(() => {
+  'use strict';
+
+  /* =========================================================
+   * 1. SOUND ENGINE (Web Audio API - zero external files)
+   * ========================================================= */
+  const Sound = (() => {
+    let enabled = true;
+    let ctx = null;
+    function getCtx() {
+      if (!enabled) return null;
+      if (!ctx) {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) return null;
+        ctx = new AudioCtx();
+      }
+      if (ctx.state === 'suspended') ctx.resume().catch(() => {});
+      return ctx;
+    }
+    function tone(freq, dur = 0.14, type = 'sine', vol = 0.12, delay = 0) {
+      const c = getCtx();
+      if (!c) return;
+      const now = c.currentTime + delay;
+      const osc = c.createOscillator();
+      const gain = c.createGain();
+      osc.type = type;
+      osc.frequency.setValueAtTime(freq, now);
+      gain.gain.setValueAtTime(0.001, now);
+      gain.gain.linearRampToValueAtTime(vol, now + 0.015);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + dur);
+      osc.connect(gain);
+      gain.connect(c.destination);
+      osc.start(now);
+      osc.stop(now + dur + 0.02);
+    }
+    return {
+      isEnabled: () => enabled,
+      toggle: () => { enabled = !enabled; return enabled; },
+      click: () => tone(520, 0.06, 'triangle', 0.08),
+      roll: () => {
+        for (let i = 0; i < 4; i++) tone(260 + i * 55, 0.055, 'square', 0.05, i * 0.06);
+      },
+      correct: () => {
+        tone(523.25, 0.13, 'triangle', 0.14, 0);
+        tone(659.25, 0.13, 'triangle', 0.14, 0.1);
+        tone(783.99, 0.22, 'triangle', 0.15, 0.2);
+      },
+      wrong: () => {
+        tone(280, 0.18, 'sawtooth', 0.08, 0);
+        tone(210, 0.28, 'sawtooth', 0.08, 0.14);
+      },
+      build: () => {
+        tone(392, 0.1, 'triangle', 0.12, 0);
+        tone(523.25, 0.12, 'triangle', 0.14, 0.08);
+        tone(659.25, 0.14, 'triangle', 0.14, 0.16);
+        tone(1046.5, 0.26, 'sine', 0.12, 0.25);
+      },
+      monster: () => {
+        tone(200, 0.2, 'sawtooth', 0.09, 0);
+        tone(160, 0.2, 'sawtooth', 0.09, 0.18);
+        tone(130, 0.35, 'sawtooth', 0.1, 0.36);
+      },
+      angel: () => {
+        [523.25, 659.25, 783.99, 1046.5, 1318.5].forEach((f, idx) => {
+          tone(f, 0.28, 'sine', 0.11, idx * 0.085);
+        });
+      },
+      victory: () => {
+        [523.25, 659.25, 783.99, 1046.5, 783.99, 1046.5].forEach((f, idx) => {
+          tone(f, idx === 5 ? 0.5 : 0.16, 'triangle', 0.14, idx * 0.12);
+        });
+      }
+    };
+  })();
+
+  /* =========================================================
+   * 2. CONFETTI
+   * ========================================================= */
+  const Confetti = (() => {
+    const canvas = document.getElementById('confettiCanvas');
+    const ctx = canvas.getContext('2d');
+    let particles = [];
+    let rafId = null;
+
+    function resize() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resize);
+    resize();
+
+    function burst(count = 45, originY = 0.35) {
+      const colors = ['#fbbf24', '#3b82f6', '#10b981', '#ef4444', '#a855f7', '#f97316'];
+      for (let i = 0; i < count; i++) {
+        particles.push({
+          x: window.innerWidth * (0.2 + Math.random() * 0.6),
+          y: window.innerHeight * originY,
+          vx: (Math.random() - 0.5) * 10,
+          vy: -Math.random() * 9 - 3,
+          size: 5 + Math.random() * 7,
+          color: colors[i % colors.length],
+          rot: Math.random() * Math.PI * 2,
+          vr: (Math.random() - 0.5) * 0.25,
+          life: 90 + Math.random() * 45
+        });
+      }
+      if (!rafId) loop();
+    }
+
+    function loop() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      particles = particles.filter(p => p.life > 0);
+      for (const p of particles) {
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += 0.24;
+        p.rot += p.vr;
+        p.life -= 1;
+        ctx.save();
+        ctx.translate(p.x, p.y);
+        ctx.rotate(p.rot);
+        ctx.globalAlpha = Math.max(0, Math.min(1, p.life / 35));
+        ctx.fillStyle = p.color;
+        ctx.fillRect(-p.size / 2, -p.size / 3, p.size, p.size * 0.66);
+        ctx.restore();
+      }
+      if (particles.length > 0) {
+        rafId = requestAnimationFrame(loop);
+      } else {
+        rafId = null;
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+      }
+    }
+    return { burst };
+  })();
+
+  /* =========================================================
+   * 3. CONSTANTS: PLAYERS, BUILDINGS, ANGEL BLESSINGS
+   * ========================================================= */
+  const PLAYER_COLORS = ['#2563eb', '#e11d48', '#059669', '#7c3aed'];
+  const AVATAR_POOL = ['🧑‍🎓', '👩‍🎓', '🦊', '🐼', '🦁', '🐰', '🚀', '🦉'];
+  const DEFAULT_NAMES = ['小藍建築師', '小紅建築師', '小綠建築師', '小紫建築師'];
+
+  const ALL_BUILDINGS = [
+    { id: 'classroom', name: '課室大樓', special: false, quick: true, desc: '朗朗讀書聲重新響起！' },
+    { id: 'playground', name: '有蓋操場', special: false, quick: true, desc: '同學又可以快樂做早操和玩遊戲！' },
+    { id: 'library', name: '圖書館', special: false, quick: true, desc: '充滿故事書的智慧寶庫建好了！' },
+    { id: 'music', name: '音樂室', special: false, quick: true, desc: '悠揚的校歌與歌聲響徹校園！' },
+    { id: 'maker', name: '呂創坊', special: false, quick: true, desc: 'STEAMaker 創意實驗室正式啟用！' },
+    { id: 'art', name: '視藝室', special: false, quick: false, desc: '五彩繽紛的畫作點綴校園！' },
+    { id: 'english', name: '英語室', special: false, quick: false, desc: '快樂學習英語的國際天地！' },
+    { id: 'garden', name: '種植園與才德圃', special: false, quick: false, desc: '小樹苗在愛心中茁壯成長！' },
+    { id: 'hall', name: '校慶大禮堂', special: true, quick: true, desc: '45周年感恩崇拜與大匯演的榮耀舞台！' },
+    { id: 'oasis', name: '呂小綠洲', special: true, quick: true, desc: 'Smart Oasis 蝴蝶園與生態魚池重現生機！' },
+    { id: 'aihub', name: '數智創知館', special: true, quick: true, desc: '校園電視台與智能機械人重新啟動！' },
+    { id: 'carnival', name: '星航嘉年華舞台', special: true, quick: false, desc: '45周年慶典與祈禱室送上感恩祝福！' }
+  ];
+
+  const ANGEL_MESSAGES = [
+    '「培仁牧愛」的愛心照亮了呂小，守護天使為你送上平安與力量！',
+    '多謝你同心協力重建 45 周年校園，願主賜你滿滿智慧與喜樂！',
+    '你在數理與愛心上都表現出色，天使拍拍翅膀把溫暖祝福送給你！',
+    '呂小 45 周年生日快樂！願每位同學健康成長、勇敢發光！'
+  ];
+
+  /* =========================================================
+   * 4. INLINE SVG ARTWORK (Buildings, Monsters, Angel, D10)
+   * ========================================================= */
+  function getRuinedBuildingSVG(isSpecial) {
+    const accent = isSpecial ? '#f59e0b' : '#94a3b8';
+    return `
+      <svg viewBox="0 0 96 80" width="76" height="64" aria-hidden="true">
+        <ellipse cx="48" cy="70" rx="38" ry="7" fill="${isSpecial ? '#fde68a' : '#cbd5e1'}" opacity="0.7"/>
+        <rect x="18" y="42" width="60" height="24" rx="3" fill="#e2e8f0" stroke="${accent}" stroke-width="2" stroke-dasharray="5 3"/>
+        <polygon points="22,66 35,48 48,66" fill="#cbd5e1"/>
+        <polygon points="46,66 60,46 74,66" fill="#94a3b8"/>
+        <rect x="28" y="28" width="12" height="14" rx="2" fill="#fde047" stroke="#ca8a04" stroke-width="1.5"/>
+        <line x1="28" y1="35" x2="40" y2="35" stroke="#ca8a04" stroke-width="2"/>
+        <path d="M58 66 L58 22 L76 28 L76 34 L58 30" fill="none" stroke="#ea580c" stroke-width="3" stroke-linecap="round"/>
+        <polygon points="62,22 70,12 78,22" fill="#f97316"/>
+        <rect x="65" y="34" width="10" height="8" rx="1" fill="#fb923c"/>
+        ${isSpecial ? '<text x="48" y="20" text-anchor="middle" font-size="16">⭐</text>' : '<text x="48" y="21" text-anchor="middle" font-size="13" fill="#64748b">🏗️</text>'}
+      </svg>`;
+  }
+
+  function getBuiltBuildingSVG(id) {
+    const map = {
+      classroom: `<svg viewBox="0 0 96 80" width="76" height="64"><ellipse cx="48" cy="72" rx="40" ry="6" fill="#93c5fd" opacity="0.45"/><rect x="14" y="26" width="68" height="44" rx="4" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/><rect x="10" y="20" width="76" height="9" rx="3" fill="#1e40af"/><rect x="22" y="34" width="12" height="10" rx="2" fill="#60a5fa"/><rect x="42" y="34" width="12" height="10" rx="2" fill="#60a5fa"/><rect x="62" y="34" width="12" height="10" rx="2" fill="#60a5fa"/><rect x="22" y="50" width="12" height="10" rx="2" fill="#93c5fd"/><rect x="62" y="50" width="12" height="10" rx="2" fill="#93c5fd"/><rect x="42" y="52" width="12" height="18" rx="2" fill="#f59e0b"/><circle cx="48" cy="14" r="6" fill="#fbbf24" stroke="#b45309" stroke-width="1.5"/></svg>`,
+      playground: `<svg viewBox="0 0 96 80" width="76" height="64"><ellipse cx="48" cy="71" rx="40" ry="6" fill="#86efac" opacity="0.55"/><path d="M12 34 Q48 10 84 34 Z" fill="#0ea5e9" stroke="#0369a1" stroke-width="2.5"/><rect x="18" y="34" width="5" height="34" fill="#64748b"/><rect x="73" y="34" width="5" height="34" fill="#64748b"/><rect x="23" y="58" width="50" height="10" rx="2" fill="#fcd34d" stroke="#d97706" stroke-width="1.5"/><circle cx="48" cy="50" r="8" fill="#fb923c" stroke="#c2410c" stroke-width="1.8"/><path d="M40 50 H56 M48 42 V58" stroke="#7c2d12" stroke-width="1.3"/></svg>`,
+      library: `<svg viewBox="0 0 96 80" width="76" height="64"><ellipse cx="48" cy="72" rx="38" ry="6" fill="#fde68a" opacity="0.55"/><rect x="16" y="28" width="64" height="42" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="2.5"/><polygon points="10,30 48,10 86,30" fill="#d97706" stroke="#92400e" stroke-width="2"/><rect x="26" y="38" width="10" height="22" rx="1" fill="#ef4444"/><rect x="38" y="42" width="10" height="18" rx="1" fill="#3b82f6"/><rect x="50" y="36" width="10" height="24" rx="1" fill="#10b981"/><rect x="62" y="40" width="10" height="20" rx="1" fill="#8b5cf6"/><rect x="24" y="60" width="48" height="4" rx="1" fill="#92400e"/></svg>`,
+      music: `<svg viewBox="0 0 96 80" width="76" height="64"><ellipse cx="48" cy="72" rx="38" ry="6" fill="#fbcfe8" opacity="0.55"/><rect x="16" y="30" width="64" height="40" rx="6" fill="#fdf2f8" stroke="#db2777" stroke-width="2.5"/><rect x="20" y="22" width="56" height="10" rx="4" fill="#ec4899"/><rect x="24" y="48" width="48" height="16" rx="2" fill="#fff" stroke="#334155" stroke-width="1.5"/><rect x="31" y="48" width="5" height="9" fill="#0f172a"/><rect x="41" y="48" width="5" height="9" fill="#0f172a"/><rect x="56" y="48" width="5" height="9" fill="#0f172a"/><text x="48" y="42" text-anchor="middle" font-size="18" fill="#be185d">🎵</text></svg>`,
+      maker: `<svg viewBox="0 0 96 80" width="76" height="64"><ellipse cx="48" cy="72" rx="38" ry="6" fill="#bae6fd" opacity="0.6"/><rect x="18" y="32" width="60" height="38" rx="6" fill="#e0f2fe" stroke="#0284c7" stroke-width="2.5"/><rect x="34" y="14" width="28" height="20" rx="6" fill="#38bdf8" stroke="#0369a1" stroke-width="2"/><circle cx="42" cy="24" r="3" fill="#fff"/><circle cx="54" cy="24" r="3" fill="#fff"/><line x1="48" y1="14" x2="48" y2="7" stroke="#0369a1" stroke-width="2.5"/><circle cx="48" cy="6" r="3" fill="#fbbf24"/><circle cx="38" cy="52" r="9" fill="#fbbf24" stroke="#b45309" stroke-width="2"/><circle cx="58" cy="50" r="7" fill="#10b981" stroke="#047857" stroke-width="2"/></svg>`,
+      art: `<svg viewBox="0 0 96 80" width="76" height="64"><ellipse cx="48" cy="72" rx="38" ry="6" fill="#fed7aa" opacity="0.6"/><rect x="18" y="28" width="60" height="42" rx="6" fill="#fff7ed" stroke="#ea580c" stroke-width="2.5"/><path d="M12 30 Q48 8 84 30" fill="#fb923c" stroke="#c2410c" stroke-width="2"/><ellipse cx="48" cy="50" rx="20" ry="13" fill="#fde68a" stroke="#b45309" stroke-width="2"/><circle cx="39" cy="48" r="3.5" fill="#ef4444"/><circle cx="48" cy="44" r="3.5" fill="#3b82f6"/><circle cx="57" cy="48" r="3.5" fill="#10b981"/><circle cx="52" cy="56" r="3.2" fill="#8b5cf6"/></svg>`,
+      english: `<svg viewBox="0 0 96 80" width="76" height="64"><ellipse cx="48" cy="72" rx="38" ry="6" fill="#c7d2fe" opacity="0.6"/><rect x="16" y="26" width="64" height="44" rx="5" fill="#eef2ff" stroke="#4f46e5" stroke-width="2.5"/><rect x="20" y="18" width="56" height="10" rx="3" fill="#4338ca"/><rect x="26" y="34" width="44" height="24" rx="6" fill="#fff" stroke="#6366f1" stroke-width="2"/><text x="48" y="51" text-anchor="middle" font-size="14" font-weight="900" fill="#3730a3">ABC</text></svg>`,
+      garden: `<svg viewBox="0 0 96 80" width="76" height="64"><ellipse cx="48" cy="71" rx="40" ry="7" fill="#4ade80" opacity="0.5"/><rect x="14" y="52" width="68" height="18" rx="4" fill="#92400e" stroke="#78350f" stroke-width="2"/><path d="M28 52 V32" stroke="#15803d" stroke-width="3"/><circle cx="28" cy="28" r="9" fill="#f472b6"/><circle cx="28" cy="28" r="4" fill="#fde047"/><path d="M48 52 V24" stroke="#15803d" stroke-width="3.5"/><circle cx="48" cy="20" r="11" fill="#fb923c"/><circle cx="48" cy="20" r="5" fill="#fef08a"/><path d="M68 52 V34" stroke="#15803d" stroke-width="3"/><circle cx="68" cy="30" r="8" fill="#60a5fa"/><circle cx="68" cy="30" r="3.5" fill="#fde047"/></svg>`,
+      hall: `<svg viewBox="0 0 96 80" width="76" height="64"><ellipse cx="48" cy="72" rx="42" ry="6" fill="#fcd34d" opacity="0.6"/><polygon points="10,32 48,8 86,32" fill="#f59e0b" stroke="#b45309" stroke-width="2.5"/><rect x="16" y="32" width="64" height="38" rx="3" fill="#fffbeb" stroke="#d97706" stroke-width="2.5"/><rect x="30" y="12" width="4" height="12" fill="#fff"/><rect x="26" y="15" width="12" height="3.5" fill="#fff"/><rect x="42" y="46" width="12" height="24" rx="5" fill="#dc2626" stroke="#991b1b" stroke-width="1.5"/><rect x="23" y="40" width="10" height="18" rx="4" fill="#3b82f6"/><rect x="63" y="40" width="10" height="18" rx="4" fill="#3b82f6"/><text x="48" y="39" text-anchor="middle" font-size="11" font-weight="900" fill="#b45309">45</text></svg>`,
+      oasis: `<svg viewBox="0 0 96 80" width="76" height="64"><ellipse cx="48" cy="68" rx="40" ry="9" fill="#38bdf8" stroke="#0284c7" stroke-width="2"/><ellipse cx="48" cy="69" rx="28" ry="5" fill="#bae6fd" opacity="0.7"/><circle cx="24" cy="36" r="14" fill="#16a34a"/><circle cx="34" cy="28" r="12" fill="#22c55e"/><rect x="24" y="46" width="7" height="16" fill="#92400e"/><circle cx="72" cy="38" r="12" fill="#15803d"/><rect x="69" y="48" width="6" height="14" fill="#92400e"/><text x="54" y="30" font-size="18">🦋</text><text x="41" y="71" font-size="12">🐟</text></svg>`,
+      aihub: `<svg viewBox="0 0 96 80" width="76" height="64"><ellipse cx="48" cy="72" rx="40" ry="6" fill="#a78bfa" opacity="0.45"/><rect x="14" y="24" width="68" height="46" rx="8" fill="#1e3a8a" stroke="#fbbf24" stroke-width="2.5"/><rect x="22" y="32" width="52" height="24" rx="5" fill="#38bdf8"/><circle cx="38" cy="44" r="5" fill="#fff"/><circle cx="58" cy="44" r="5" fill="#fff"/><circle cx="38" cy="44" r="2.2" fill="#0f172a"/><circle cx="58" cy="44" r="2.2" fill="#0f172a"/><path d="M41 51 Q48 56 55 51" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><rect x="34" y="13" width="28" height="11" rx="4" fill="#f59e0b"/><text x="48" y="22" text-anchor="middle" font-size="8.5" font-weight="900" fill="#1e3a8a">AI · TV</text></svg>`,
+      carnival: `<svg viewBox="0 0 96 80" width="76" height="64"><ellipse cx="48" cy="72" rx="40" ry="6" fill="#fde68a" opacity="0.6"/><path d="M12 68 V34 L48 12 L84 34 V68 Z" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/><polygon points="12,34 48,12 84,34" fill="#ef4444"/><polygon points="28,34 48,12 68,34" fill="#facc15"/><rect x="26" y="42" width="44" height="26" rx="3" fill="#fff" stroke="#f59e0b" stroke-width="2"/><text x="48" y="59" text-anchor="middle" font-size="14" font-weight="900" fill="#1e3a8a">🚀45</text><circle cx="48" cy="8" r="5" fill="#fbbf24"/></svg>`
+    };
+    return map[id] || map.classroom;
+  }
+
+  function getMonsterSVG(category) {
+    if (category === 'length') {
+      return `<svg viewBox="0 0 120 100" width="108" height="90">
+        <rect x="34" y="12" width="52" height="72" rx="14" fill="#f59e0b" stroke="#92400e" stroke-width="3.5"/>
+        <path d="M34 26 H46 M34 38 H42 M34 50 H46 M34 62 H42 M34 74 H46" stroke="#78350f" stroke-width="2.5"/>
+        <circle cx="54" cy="38" r="7" fill="#fff"/><circle cx="71" cy="38" r="7" fill="#fff"/>
+        <circle cx="55" cy="38" r="3" fill="#0f172a"/><circle cx="72" cy="38" r="3" fill="#0f172a"/>
+        <path d="M50 58 Q62 50 74 58" fill="none" stroke="#78350f" stroke-width="3.5" stroke-linecap="round"/>
+        <polygon points="44,12 50,2 56,12" fill="#ef4444"/><polygon points="64,12 70,2 76,12" fill="#ef4444"/>
+      </svg>`;
+    }
+    if (category === 'time') {
+      return `<svg viewBox="0 0 120 100" width="108" height="90">
+        <circle cx="30" cy="24" r="12" fill="#7c3aed"/><circle cx="90" cy="24" r="12" fill="#7c3aed"/>
+        <circle cx="60" cy="54" r="36" fill="#ede9fe" stroke="#5b21b6" stroke-width="4"/>
+        <circle cx="48" cy="46" r="6" fill="#fff"/><circle cx="72" cy="46" r="6" fill="#fff"/>
+        <circle cx="48" cy="46" r="2.8" fill="#1e1b4b"/><circle cx="72" cy="46" r="2.8" fill="#1e1b4b"/>
+        <line x1="60" y1="54" x2="60" y2="31" stroke="#dc2626" stroke-width="3.5" stroke-linecap="round"/>
+        <line x1="60" y1="54" x2="78" y2="54" stroke="#2563eb" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M46 70 Q60 62 74 70" fill="none" stroke="#5b21b6" stroke-width="3.5" stroke-linecap="round"/>
+      </svg>`;
+    }
+    return `<svg viewBox="0 0 120 100" width="108" height="90">
+      <circle cx="60" cy="52" r="35" fill="#fbbf24" stroke="#b45309" stroke-width="4"/>
+      <circle cx="60" cy="52" r="26" fill="#fef3c7" stroke="#f59e0b" stroke-width="2" stroke-dasharray="4 3"/>
+      <polygon points="36,24 44,8 52,20" fill="#ef4444"/><polygon points="68,20 76,8 84,24" fill="#ef4444"/>
+      <circle cx="48" cy="44" r="6" fill="#fff"/><circle cx="72" cy="44" r="6" fill="#fff"/>
+      <circle cx="48" cy="44" r="2.8" fill="#0f172a"/><circle cx="72" cy="44" r="2.8" fill="#0f172a"/>
+      <text x="60" y="72" text-anchor="middle" font-size="22" font-weight="900" fill="#b45309">$</text>
+    </svg>`;
+  }
+
+  function getAngelSVG() {
+    return `<svg viewBox="0 0 150 125" width="136" height="114">
+      <ellipse cx="75" cy="18" rx="22" ry="6" fill="none" stroke="#f59e0b" stroke-width="4.5"/>
+      <path d="M62 62 C32 28 8 42 18 72 C24 88 46 84 62 74 Z" fill="#fef9c3" stroke="#f59e0b" stroke-width="2.5"/>
+      <path d="M88 62 C118 28 142 42 132 72 C126 88 104 84 88 74 Z" fill="#fef9c3" stroke="#f59e0b" stroke-width="2.5"/>
+      <path d="M52 110 L62 66 L88 66 L98 110 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+      <circle cx="75" cy="48" r="20" fill="#fde68a" stroke="#d97706" stroke-width="2.2"/>
+      <path d="M58 44 Q75 28 92 44" fill="#92400e"/>
+      <circle cx="68" cy="50" r="2.5" fill="#1e293b"/><circle cx="82" cy="50" r="2.5" fill="#1e293b"/>
+      <path d="M69 57 Q75 63 81 57" fill="none" stroke="#be123c" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="75" y="96" text-anchor="middle" font-size="22">💖</text>
+      <text x="26" y="28" font-size="18">✨</text>
+      <text x="114" y="28" font-size="18">✨</text>
+    </svg>`;
+  }
+
+  function d10SVG(fillColor, strokeColor) {
+    return `<svg viewBox="0 0 100 100" aria-hidden="true">
+      <polygon points="50,4 94,36 78,94 22,94 6,36" fill="${fillColor}" stroke="${strokeColor}" stroke-width="5" stroke-linejoin="round"/>
+      <polygon points="50,14 82,39 70,84 30,84 18,39" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="2"/>
+    </svg>`;
+  }
+
+  /* =========================================================
+   * 5. QUESTION VISUALIZERS (Ruler, Clock, Calendar, HK Money)
+   * ========================================================= */
+  function renderRulerSVG({ startCm = 0, lengthCm = 5, maxCm = 10, objName = '鉛筆', objColor = '#3b82f6' }) {
+    const padX = 24;
+    const width = 320;
+    const scale = (width - padX * 2) / maxCm;
+    const objX = padX + startCm * scale;
+    const objW = lengthCm * scale;
+    let ticks = '';
+    for (let i = 0; i <= maxCm; i++) {
+      const x = padX + i * scale;
+      ticks += `<line x1="${x}" y1="54" x2="${x}" y2="70" stroke="#0f172a" stroke-width="2"/>`;
+      ticks += `<text x="${x}" y="86" text-anchor="middle" font-size="12" font-weight="800" fill="#0f172a">${i}</text>`;
+      if (i < maxCm) {
+        const xm = x + scale / 2;
+        ticks += `<line x1="${xm}" y1="54" x2="${xm}" y2="63" stroke="#475569" stroke-width="1.3"/>`;
+      }
+    }
+    return `<svg viewBox="0 0 ${width} 98" width="100%" style="max-width:330px;">
+      <text x="${objX + objW / 2}" y="22" text-anchor="middle" font-size="12" font-weight="800" fill="#1e3a8a">${objName}</text>
+      <rect x="${objX}" y="29" width="${objW}" height="18" rx="4" fill="${objColor}" stroke="#1e293b" stroke-width="1.8"/>
+      <line x1="${objX}" y1="26" x2="${objX}" y2="54" stroke="#ef4444" stroke-width="1.6" stroke-dasharray="3 2"/>
+      <line x1="${objX + objW}" y1="26" x2="${objX + objW}" y2="54" stroke="#ef4444" stroke-width="1.6" stroke-dasharray="3 2"/>
+      <rect x="${padX - 10}" y="54" width="${width - padX * 2 + 20}" height="38" rx="5" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+      ${ticks}
+      <text x="${width - 14}" y="90" text-anchor="end" font-size="9" font-weight="800" fill="#92400e">cm</text>
+    </svg>`;
+  }
+
+  function renderClockSVG({ hour, minute }) {
+    const cx = 65, cy = 65, r = 54;
+    const hourAngle = (hour % 12) * 30 + minute * 0.5;
+    const minuteAngle = minute * 6;
+    let marks = '';
+    for (let i = 0; i < 60; i++) {
+      const ang = (i * 6 - 90) * Math.PI / 180;
+      const isHr = i % 5 === 0;
+      const r1 = isHr ? r - 8 : r - 4;
+      const x1 = cx + Math.cos(ang) * r1, y1 = cy + Math.sin(ang) * r1;
+      const x2 = cx + Math.cos(ang) * r, y2 = cy + Math.sin(ang) * r;
+      marks += `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="${isHr ? '#1e3a8a' : '#94a3b8'}" stroke-width="${isHr ? 2.4 : 1.1}"/>`;
+    }
+    let nums = '';
+    for (let h = 1; h <= 12; h++) {
+      const ang = (h * 30 - 90) * Math.PI / 180;
+      const x = cx + Math.cos(ang) * (r - 17);
+      const y = cy + Math.sin(ang) * (r - 17) + 4.5;
+      nums += `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1e293b">${h}</text>`;
+    }
+    const hRad = (hourAngle - 90) * Math.PI / 180;
+    const mRad = (minuteAngle - 90) * Math.PI / 180;
+    const hx = cx + Math.cos(hRad) * 26, hy = cy + Math.sin(hRad) * 26;
+    const mx = cx + Math.cos(mRad) * 40, my = cy + Math.sin(mRad) * 40;
+    return `<svg viewBox="0 0 130 130" width="124" height="124">
+      <circle cx="${cx}" cy="${cy}" r="${r + 4}" fill="#2563eb"/>
+      <circle cx="${cx}" cy="${cy}" r="${r}" fill="#ffffff" stroke="#fde68a" stroke-width="2"/>
+      ${marks}${nums}
+      <line x1="${cx}" y1="${cy}" x2="${hx.toFixed(1)}" y2="${hy.toFixed(1)}" stroke="#dc2626" stroke-width="4.5" stroke-linecap="round"/>
+      <line x1="${cx}" y1="${cy}" x2="${mx.toFixed(1)}" y2="${my.toFixed(1)}" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="${cx}" cy="${cy}" r="4.5" fill="#0f172a"/>
+    </svg>`;
+  }
+
+  function renderCalendarSVG({ monthTitle, bigText, subText, accent = '#dc2626' }) {
+    return `<svg viewBox="0 0 180 110" width="175" height="106">
+      <rect x="8" y="6" width="164" height="98" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="3"/>
+      <rect x="8" y="6" width="164" height="30" rx="12" fill="${accent}"/>
+      <rect x="8" y="22" width="164" height="14" fill="${accent}"/>
+      <circle cx="42" cy="14" r="5" fill="#fef3c7"/><circle cx="138" cy="14" r="5" fill="#fef3c7"/>
+      <text x="90" y="26" text-anchor="middle" font-size="14" font-weight="900" fill="#fff">${monthTitle}</text>
+      <text x="90" y="72" text-anchor="middle" font-size="26" font-weight="900" fill="#0f172a">${bigText}</text>
+      <text x="90" y="94" text-anchor="middle" font-size="11.5" font-weight="800" fill="#475569">${subText}</text>
+    </svg>`;
+  }
+
+  function renderMoneySVG(items) {
+    // items: array of values (0.1, 0.2, 0.5, 1, 2, 5, 10, 'n10', 'n20', 'n50', 'n100')
+    let x = 8, y = 10;
+    let maxRowH = 0;
+    let els = '';
+    const placed = [];
+    const maxW = 316;
+
+    for (const item of items) {
+      let w = 44, h = 44, svg = '';
+      if (typeof item === 'string' && item.startsWith('n')) {
+        const val = parseInt(item.slice(1), 10);
+        w = 72; h = 38;
+        const colors = {
+          10: ['#7e22ce', '#f3e8ff', '#581c87'],
+          20: ['#1d4ed8', '#dbeafe', '#1e3a8a'],
+          50: ['#047857', '#d1fae5', '#064e3b'],
+          100: ['#b91c1c', '#fee2e2', '#7f1d1d']
+        };
+        const [stroke, fill, textC] = colors[val] || colors[20];
+        svg = `<rect x="0" y="0" width="${w}" height="${h}" rx="5" fill="${fill}" stroke="${stroke}" stroke-width="2.5"/>
+          <rect x="4" y="4" width="${w - 8}" height="${h - 8}" rx="3" fill="none" stroke="${stroke}" stroke-width="1" stroke-dasharray="3 2"/>
+          <text x="${w / 2}" y="${h / 2 + 5}" text-anchor="middle" font-size="14" font-weight="900" fill="${textC}">$${val}</text>`;
+      } else {
+        const val = Number(item);
+        if (val === 10) {
+          w = 46; h = 46;
+          svg = `<circle cx="23" cy="23" r="21" fill="#eab308" stroke="#a16207" stroke-width="2.2"/>
+            <circle cx="23" cy="23" r="14" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+            <text x="23" y="28" text-anchor="middle" font-size="12" font-weight="900" fill="#1e293b">$10</text>`;
+        } else if (val === 5) {
+          w = 46; h = 46;
+          svg = `<circle cx="23" cy="23" r="21" fill="#cbd5e1" stroke="#475569" stroke-width="3"/>
+            <text x="23" y="28" text-anchor="middle" font-size="13" font-weight="900" fill="#0f172a">$5</text>`;
+        } else if (val === 2) {
+          w = 42; h = 42;
+          svg = `<circle cx="21" cy="21" r="19" fill="#e2e8f0" stroke="#64748b" stroke-width="2.5" stroke-dasharray="6 2"/>
+            <text x="21" y="26" text-anchor="middle" font-size="12.5" font-weight="900" fill="#0f172a">$2</text>`;
+        } else if (val === 1) {
+          w = 40; h = 40;
+          svg = `<circle cx="20" cy="20" r="18" fill="#f1f5f9" stroke="#64748b" stroke-width="2.2"/>
+            <text x="20" y="25" text-anchor="middle" font-size="12" font-weight="900" fill="#0f172a">$1</text>`;
+        } else if (val === 0.5) {
+          w = 40; h = 40;
+          svg = `<circle cx="20" cy="20" r="18" fill="#fde68a" stroke="#b45309" stroke-width="2.2"/>
+            <text x="20" y="24" text-anchor="middle" font-size="10.5" font-weight="900" fill="#78350f">5毫</text>`;
+        } else if (val === 0.2) {
+          w = 38; h = 38;
+          svg = `<circle cx="19" cy="19" r="17" fill="#fcd34d" stroke="#b45309" stroke-width="2.2" stroke-dasharray="5 2"/>
+            <text x="19" y="23" text-anchor="middle" font-size="10" font-weight="900" fill="#78350f">2毫</text>`;
+        } else {
+          w = 36; h = 36;
+          svg = `<circle cx="18" cy="18" r="16" fill="#fed7aa" stroke="#9a3412" stroke-width="2"/>
+            <text x="18" y="22" text-anchor="middle" font-size="9.5" font-weight="900" fill="#7c2d12">1毫</text>`;
+        }
+      }
+      if (x + w > maxW) {
+        x = 8;
+        y += maxRowH + 8;
+        maxRowH = 0;
+      }
+      placed.push(`<g transform="translate(${x},${y})">${svg}</g>`);
+      x += w + 8;
+      if (h > maxRowH) maxRowH = h;
+    }
+    const totalH = Math.max(58, y + maxRowH + 10);
+    els = placed.join('');
+    return `<svg viewBox="0 0 ${maxW + 8} ${totalH}" width="100%" style="max-width:326px;">${els}</svg>`;
+  }
+
+  /* =========================================================
+   * 6. MONSTER QUESTION BANK (30 Verified HK P2 Questions)
+   *    10 Length · 10 Time & Calendar · 10 HK Coins/Notes
+   * ========================================================= */
+  const MONSTER_BANK = [
+    // --- LENGTH (10) ---
+    {
+      id: 'L1', category: 'length', monsterName: '尺子怪獸',
+      topicLabel: '長度與距離量度',
+      q: '看看下面的尺子，這枝藍色的鉛筆有多長？',
+      visualType: 'ruler', visualData: { startCm: 0, lengthCm: 6, maxCm: 10, objName: '鉛筆', objColor: '#3b82f6' },
+      options: ['5 厘米', '6 厘米', '7 厘米', '8 厘米'], answerIndex: 1,
+      explain: '鉛筆從 0 cm 開始，對準 6 cm，所以長度是 6 厘米。'
+    },
+    {
+      id: 'L2', category: 'length', monsterName: '尺子怪獸',
+      topicLabel: '長度與距離量度',
+      q: '注意！這塊擦膠不是從 0 開始量度的。它有多長？',
+      visualType: 'ruler', visualData: { startCm: 2, lengthCm: 4, maxCm: 10, objName: '擦膠', objColor: '#f43f5e' },
+      options: ['6 厘米', '4 厘米', '3 厘米', '2 厘米'], answerIndex: 1,
+      explain: '從 2 cm 量到 6 cm，6 − 2 = 4 厘米！'
+    },
+    {
+      id: 'L3', category: 'length', monsterName: '尺子怪獸',
+      topicLabel: '長度與距離量度',
+      q: '呂小課室的黑板長度，最適合用哪一個單位量度？',
+      visualType: 'calendar', visualData: { monthTitle: '長度單位選擇', bigText: '黑板', subText: '厘米(cm) 還是 米(m)？', accent: '#d97706' },
+      options: ['米 (m)', '厘米 (cm)', '分鐘', '元'], answerIndex: 0,
+      explain: '黑板比較長，超過 1 米，所以最適合用「米 (m)」量度。'
+    },
+    {
+      id: 'L4', category: 'length', monsterName: '尺子怪獸',
+      topicLabel: '長度與距離量度',
+      q: '1 米 25 厘米等於多少厘米？',
+      visualType: 'calendar', visualData: { monthTitle: '單位換算', bigText: '1 m 25 cm', subText: '記住：1 米 = 100 厘米', accent: '#0284c7' },
+      options: ['125 厘米', '102 厘米', '26 厘米', '152 厘米'], answerIndex: 0,
+      explain: '1 米 = 100 厘米，100 + 25 = 125 厘米！'
+    },
+    {
+      id: 'L5', category: 'length', monsterName: '尺子怪獸',
+      topicLabel: '長度與距離量度',
+      q: '這條綠色彩帶從 1 cm 量到 8 cm，彩帶長多少厘米？',
+      visualType: 'ruler', visualData: { startCm: 1, lengthCm: 7, maxCm: 10, objName: '彩帶', objColor: '#10b981' },
+      options: ['8 厘米', '7 厘米', '6 厘米', '9 厘米'], answerIndex: 1,
+      explain: '彩帶從 1 cm 到 8 cm，8 − 1 = 7 厘米！'
+    },
+    {
+      id: 'L6', category: 'length', monsterName: '尺子怪獸',
+      topicLabel: '長度與距離量度',
+      q: '量度一條校慶絲帶，哪一樣最適合用「厘米 (cm)」？',
+      visualType: 'calendar', visualData: { monthTitle: '生活量度', bigText: 'cm / m', subText: '比較物件的長短', accent: '#059669' },
+      options: ['操場跑道', '校舍高度', '數學書厚度', '籃球場長度'], answerIndex: 2,
+      explain: '數學書比較短小，適合用「厘米 (cm)」量度；跑道、校舍和籃球場都用「米 (m)」。'
+    },
+    {
+      id: 'L7', category: 'length', monsterName: '尺子怪獸',
+      topicLabel: '長度與距離量度',
+      q: '小明從有蓋操場走到圖書館走了 35 米，再走到禮堂走了 25 米，一共走了多少米？',
+      visualType: 'calendar', visualData: { monthTitle: '校園距離', bigText: '35m + 25m', subText: '一共走了多遠？', accent: '#2563eb' },
+      options: ['50 米', '60 米', '65 米', '55 米'], answerIndex: 1,
+      explain: '35 + 25 = 60 米！'
+    },
+    {
+      id: 'L8', category: 'length', monsterName: '尺子怪獸',
+      topicLabel: '長度與距離量度',
+      q: '2 米等於多少厘米？',
+      visualType: 'calendar', visualData: { monthTitle: '單位換算', bigText: '2 m = ? cm', subText: '1 米 = 100 厘米', accent: '#7c3aed' },
+      options: ['20 厘米', '102 厘米', '200 厘米', '2000 厘米'], answerIndex: 2,
+      explain: '1 米 = 100 厘米，所以 2 米 = 200 厘米！'
+    },
+    {
+      id: 'L9', category: 'length', monsterName: '尺子怪獸',
+      topicLabel: '長度與距離量度',
+      q: '看看下面的尺子，這枝黃色蠟筆從 3 cm 量到 9 cm，長多少厘米？',
+      visualType: 'ruler', visualData: { startCm: 3, lengthCm: 6, maxCm: 10, objName: '蠟筆', objColor: '#eab308' },
+      options: ['5 厘米', '6 厘米', '7 厘米', '9 厘米'], answerIndex: 1,
+      explain: '9 − 3 = 6 厘米！'
+    },
+    {
+      id: 'L10', category: 'length', monsterName: '尺子怪獸',
+      topicLabel: '長度與距離量度',
+      q: '一條繩子長 80 厘米，剪去 35 厘米做裝飾後，還餘多少厘米？',
+      visualType: 'calendar', visualData: { monthTitle: '長度計算', bigText: '80 − 35', subText: '單位：厘米 (cm)', accent: '#ea580c' },
+      options: ['45 厘米', '55 厘米', '35 厘米', '50 厘米'], answerIndex: 0,
+      explain: '80 − 35 = 45 厘米！'
+    },
+
+    // --- TIME & CALENDAR (10) ---
+    {
+      id: 'T1', category: 'time', monsterName: '時鐘怪獸',
+      topicLabel: '時間與日曆',
+      q: '看看時鐘，現在是幾時幾分？',
+      visualType: 'clock', visualData: { hour: 8, minute: 30 },
+      options: ['8 時 15 分', '8 時 30 分', '9 時 30 分', '6 時 40 分'], answerIndex: 1,
+      explain: '時針在 8 和 9 中間，分針指著 6（30 分），所以是 8 時 30 分（8 時半）！'
+    },
+    {
+      id: 'T2', category: 'time', monsterName: '時鐘怪獸',
+      topicLabel: '時間與日曆',
+      q: '校慶感恩崇拜開始啦！時鐘顯示現在是幾時幾分？',
+      visualType: 'clock', visualData: { hour: 10, minute: 15 },
+      options: ['10 時 03 分', '10 時 15 分', '3 時 50 分', '10 時 30 分'], answerIndex: 1,
+      explain: '時針剛過 10，分針指著 3（3 × 5 = 15 分），所以是 10 時 15 分！'
+    },
+    {
+      id: 'T3', category: 'time', monsterName: '時鐘怪獸',
+      topicLabel: '時間與日曆',
+      q: '小息結束了，看看時鐘現在是幾時幾分？',
+      visualType: 'clock', visualData: { hour: 11, minute: 45 },
+      options: ['11 時 45 分', '12 時 45 分', '9 時 55 分', '11 時 15 分'], answerIndex: 0,
+      explain: '時針快到 12（仍在 11 與 12 之間），分針指著 9（9 × 5 = 45 分），是 11 時 45 分！'
+    },
+    {
+      id: 'T4', category: 'time', monsterName: '時鐘怪獸',
+      topicLabel: '時間與日曆',
+      q: '放學時間到了！看看時鐘，現在是幾時？',
+      visualType: 'clock', visualData: { hour: 3, minute: 0 },
+      options: ['12 時 15 分', '3 時正', '2 時 55 分', '6 時 15 分'], answerIndex: 1,
+      explain: '時針指著 3，分針指著 12，所以是 3 時正！'
+    },
+    {
+      id: 'T5', category: 'time', monsterName: '時鐘怪獸',
+      topicLabel: '時間與日曆',
+      q: '時鐘顯示幾時幾分？',
+      visualType: 'clock', visualData: { hour: 2, minute: 20 },
+      options: ['2 時 04 分', '2 時 20 分', '4 時 10 分', '2 時 25 分'], answerIndex: 1,
+      explain: '時針過了 2，分針指著 4（4 × 5 = 20 分），是 2 時 20 分！'
+    },
+    {
+      id: 'T6', category: 'time', monsterName: '時鐘怪獸',
+      topicLabel: '時間與日曆',
+      q: '「星航嘉年華」在上午 9:00 開始，上午 11:00 結束，一共舉行了多少小時？',
+      visualType: 'calendar', visualData: { monthTitle: '活動時間', bigText: '9:00 → 11:00', subText: '經過了多久？', accent: '#7c3aed' },
+      options: ['1 小時', '2 小時', '3 小時', '4 小時'], answerIndex: 1,
+      explain: '11 − 9 = 2 小時！'
+    },
+    {
+      id: 'T7', category: 'time', monsterName: '時鐘怪獸',
+      topicLabel: '時間與日曆',
+      q: '1 個星期有 7 天，那 3 個星期一共有多少天？',
+      visualType: 'calendar', visualData: { monthTitle: '日曆小知識', bigText: '3 個星期', subText: '1 星期 = 7 天', accent: '#2563eb' },
+      options: ['14 天', '20 天', '21 天', '28 天'], answerIndex: 2,
+      explain: '3 × 7 = 21 天！'
+    },
+    {
+      id: 'T8', category: 'time', monsterName: '時鐘怪獸',
+      topicLabel: '時間與日曆',
+      q: '一年一共有多少個月？',
+      visualType: 'calendar', visualData: { monthTitle: '2027 年曆', bigText: '1 年 = ? 月', subText: '從 1 月數到 12 月', accent: '#dc2626' },
+      options: ['10 個月', '12 個月', '7 個月', '24 個月'], answerIndex: 1,
+      explain: '一年有 12 個月！'
+    },
+    {
+      id: 'T9', category: 'time', monsterName: '時鐘怪獸',
+      topicLabel: '時間與日曆',
+      q: '如果今天是星期一，再過 4 天是星期幾？',
+      visualType: 'calendar', visualData: { monthTitle: '星期計算', bigText: '星期一 + 4天', subText: '一、二、三、四、五…', accent: '#059669' },
+      options: ['星期三', '星期四', '星期五', '星期六'], answerIndex: 2,
+      explain: '星期一往後數 4 天：星期二、星期三、星期四、星期五！'
+    },
+    {
+      id: 'T10', category: 'time', monsterName: '時鐘怪獸',
+      topicLabel: '時間與日曆',
+      q: '小美 7:50 到學校，早會 8:00 開始。她早到了多少分鐘？',
+      visualType: 'clock', visualData: { hour: 7, minute: 50 },
+      options: ['5 分鐘', '10 分鐘', '15 分鐘', '20 分鐘'], answerIndex: 1,
+      explain: '從 7 時 50 分到 8 時正，相差 60 − 50 = 10 分鐘！'
+    },
+
+    // --- HK COINS & NOTES (10) ---
+    {
+      id: 'M1', category: 'money', monsterName: '金幣怪獸',
+      topicLabel: '香港硬幣／鈔票概念',
+      q: '數一數下面的香港硬幣，一共有多少元？',
+      visualType: 'money', visualData: [5, 2, 1], sumCheck: 8,
+      options: ['$7', '$8', '$9', '$10'], answerIndex: 1,
+      explain: '$5 + $2 + $1 = $8！'
+    },
+    {
+      id: 'M2', category: 'money', monsterName: '金幣怪獸',
+      topicLabel: '香港硬幣／鈔票概念',
+      q: '下面的香港紙幣和硬幣，合共有多少元？',
+      visualType: 'money', visualData: ['n20', 10, 5], sumCheck: 35,
+      options: ['$25', '$30', '$35', '$40'], answerIndex: 2,
+      explain: '$20 + $10 + $5 = $35！'
+    },
+    {
+      id: 'M3', category: 'money', monsterName: '金幣怪獸',
+      topicLabel: '香港硬幣／鈔票概念',
+      q: '數一數下面的硬幣，合共有多少元多少角？',
+      visualType: 'money', visualData: [2, 1, 0.5], sumCheck: 3.5,
+      options: ['$3.50（3元5角）', '$3.20（3元2角）', '$2.50（2元5角）', '$4.50（4元5角）'], answerIndex: 0,
+      explain: '$2 + $1 + 5毫 = $3.50（3元5角）！'
+    },
+    {
+      id: 'M4', category: 'money', monsterName: '金幣怪獸',
+      topicLabel: '香港硬幣／鈔票概念',
+      q: '下面的香港鈔票加起來是多少元？',
+      visualType: 'money', visualData: ['n50', 'n20', 'n10'], sumCheck: 80,
+      options: ['$70', '$80', '$90', '$100'], answerIndex: 1,
+      explain: '$50 + $20 + $10 = $80！'
+    },
+    {
+      id: 'M5', category: 'money', monsterName: '金幣怪獸',
+      topicLabel: '香港硬幣／鈔票概念',
+      q: '在校慶嘉年華買一本筆記簿要 $12，你付出一張 $20 紙幣，應找回多少元？',
+      visualType: 'money', visualData: ['n20'], sumCheck: 20,
+      options: ['$6', '$7', '$8', '$12'], answerIndex: 2,
+      explain: '$20 − $12 = $8，應找回 $8！'
+    },
+    {
+      id: 'M6', category: 'money', monsterName: '金幣怪獸',
+      topicLabel: '香港硬幣／鈔票概念',
+      q: '數一數下面的雙色金銀幣和硬幣，一共有多少元？',
+      visualType: 'money', visualData: [10, 5, 2, 2], sumCheck: 19,
+      options: ['$17', '$18', '$19', '$20'], answerIndex: 2,
+      explain: '$10 + $5 + $2 + $2 = $19！'
+    },
+    {
+      id: 'M7', category: 'money', monsterName: '金幣怪獸',
+      topicLabel: '香港硬幣／鈔票概念',
+      q: '小強把一個 $5 硬幣換成 $1 硬幣，可以換到多少個 $1 硬幣？',
+      visualType: 'money', visualData: [5], sumCheck: 5,
+      options: ['2 個', '4 個', '5 個', '10 個'], answerIndex: 2,
+      explain: '1 個 $5 硬幣等於 5 個 $1 硬幣！'
+    },
+    {
+      id: 'M8', category: 'money', monsterName: '金幣怪獸',
+      topicLabel: '香港硬幣／鈔票概念',
+      q: '數一數這些角子硬幣（5毫和2毫），合共是多少元？',
+      visualType: 'money', visualData: [0.5, 0.5, 0.2, 0.2, 0.1], sumCheck: 1.5,
+      options: ['$1.00', '$1.20', '$1.50', '$2.00'], answerIndex: 2,
+      explain: '5毫 + 5毫 = 10毫（$1），加上 2毫 + 2毫 + 1毫 = 5毫，合共 $1.50（1元5角）！'
+    },
+    {
+      id: 'M9', category: 'money', monsterName: '金幣怪獸',
+      topicLabel: '香港硬幣／鈔票概念',
+      q: '一張紅色 $100 紙幣，可以換到多少張綠色 $50 紙幣？',
+      visualType: 'money', visualData: ['n100'], sumCheck: 100,
+      options: ['1 張', '2 張', '5 張', '10 張'], answerIndex: 1,
+      explain: '$50 + $50 = $100，所以可以換到 2 張 $50 紙幣！'
+    },
+    {
+      id: 'M10', category: 'money', monsterName: '金幣怪獸',
+      topicLabel: '香港硬幣／鈔票概念',
+      q: '你買了 $18 的校慶襟章，付出下面這張紙幣，應找回多少元？',
+      visualType: 'money', visualData: ['n50'], sumCheck: 50,
+      options: ['$22', '$32', '$38', '$42'], answerIndex: 1,
+      explain: '$50 − $18 = $32！'
+    }
+  ];
+
+  /* =========================================================
+   * 7. GAME STATE & HELPERS
+   * ========================================================= */
+  const State = {
+    mode: '1p',
+    boardSize: 12,
+    difficulty: 'standard',
+    phase: 'SETUP', // SETUP | START_TURN | MONSTER_INTRO | MONSTER_QUESTION | WAIT_OP_ROLL | WAIT_NUM1_ROLL | WAIT_NUM2_ROLL | WAIT_ANSWER | WAIT_BUILD | ANGEL_BLESSING | GAME_OVER
+    players: [],
+    buildings: [],
+    currentPlayerIdx: 0,
+    turnNumber: 1,
+    busy: false,
+    // Turn working data
+    op: null,          // '+', '-', '×'
+    d1Tens: null, d1Ones: null,
+    d2Tens: null, d2Ones: null,
+    num1: null, num2: null,
+    swapped: false,
+    expectedAnswer: null,
+    inputBuffer: '',
+    showHint: false,
+    currentMonsterQ: null,
+    usedMonsterIds: new Set(),
+    lastBuiltId: null,
+    activeFeedback: null,
+    pendingNextTurn: false,
+    pendingRollAfterMonster: false,
+    botTimers: [],
+    logs: []
+  };
+
+  let setupDraft = [
+    { name: DEFAULT_NAMES[0], avatar: '🧑‍🎓' },
+    { name: 'Tobot 機械人', avatar: '🤖', isBot: true },
+    { name: DEFAULT_NAMES[2], avatar: '🦊' },
+    { name: DEFAULT_NAMES[3], avatar: '🐼' }
+  ];
+
+  function clearBotTimers() {
+    for (const id of State.botTimers) clearTimeout(id);
+    State.botTimers = [];
+  }
+  function scheduleBot(fn, delay) {
+    const id = setTimeout(() => {
+      State.botTimers = State.botTimers.filter(t => t !== id);
+      if (State.phase === 'SETUP' || State.phase === 'GAME_OVER') return;
+      fn();
+    }, delay);
+    State.botTimers.push(id);
+  }
+
+  function randInt(min, max) {
+    return Math.floor(Math.random() * (max - min + 1)) + min;
+  }
+
+  function addLog(text) {
+    State.logs.unshift(text);
+    if (State.logs.length > 25) State.logs.pop();
+    renderLog();
+  }
+
+  function currentPlayer() {
+    return State.players[State.currentPlayerIdx];
+  }
+
+  function rollArithmeticNumbers(op, difficulty) {
+    if (op === '×') {
+      const a = randInt(1, 9);
+      const b = randInt(1, 9);
+      return { d1Tens: null, d1Ones: a, d2Tens: null, d2Ones: b, num1: a, num2: b, swapped: false, answer: a * b };
+    }
+    const t1 = difficulty === 'easy' && op === '+' ? randInt(1, 7) : randInt(1, 9);
+    const o1 = randInt(0, 9);
+    const num1Raw = t1 * 10 + o1;
+    let t2Max = 9;
+    if (difficulty === 'easy' && op === '+') {
+      t2Max = Math.max(1, Math.floor((99 - num1Raw) / 10));
+    }
+    const t2 = randInt(1, t2Max);
+    let o2Max = 9;
+    if (difficulty === 'easy' && op === '+' && num1Raw + t2 * 10 + 9 > 99) {
+      o2Max = Math.max(0, 99 - (num1Raw + t2 * 10));
+    }
+    const o2 = randInt(0, o2Max);
+    const num2Raw = t2 * 10 + o2;
+    let num1 = num1Raw, num2 = num2Raw, swapped = false;
+    if (op === '-' && num1 < num2) {
+      num1 = num2Raw;
+      num2 = num1Raw;
+      swapped = true;
+    }
+    const answer = op === '+' ? num1 + num2 : num1 - num2;
+    return { d1Tens: t1, d1Ones: o1, d2Tens: t2, d2Ones: o2, num1, num2, swapped, answer };
+  }
+
+  /* =========================================================
+   * 8. DOM REFS
+   * ========================================================= */
+  const els = {
+    setupScreen: document.getElementById('setupScreen'),
+    gameScreen: document.getElementById('gameScreen'),
+    headerProgressWrap: document.getElementById('headerProgressWrap'),
+    progressText: document.getElementById('progressText'),
+    progressFill: document.getElementById('progressFill'),
+    soundToggleBtn: document.getElementById('soundToggleBtn'),
+    rulesBtn: document.getElementById('rulesBtn'),
+    restartBtn: document.getElementById('restartBtn'),
+    modeGroup: document.getElementById('modeGroup'),
+    size12Btn: document.getElementById('size12Btn'),
+    size8Btn: document.getElementById('size8Btn'),
+    diffStdBtn: document.getElementById('diffStdBtn'),
+    diffEasyBtn: document.getElementById('diffEasyBtn'),
+    playersConfig: document.getElementById('playersConfig'),
+    startGameBtn: document.getElementById('startGameBtn'),
+    buildBanner: document.getElementById('buildBanner'),
+    campusGrid: document.getElementById('campusGrid'),
+    roundLabel: document.getElementById('roundLabel'),
+    scoreboard: document.getElementById('scoreboard'),
+    stageTitle: document.getElementById('stageTitle'),
+    hintToggleBtn: document.getElementById('hintToggleBtn'),
+    stageBody: document.getElementById('stageBody'),
+    logList: document.getElementById('logList'),
+    monsterModal: document.getElementById('monsterModal'),
+    monsterModalSvg: document.getElementById('monsterModalSvg'),
+    monsterModalTag: document.getElementById('monsterModalTag'),
+    monsterModalName: document.getElementById('monsterModalName'),
+    monsterModalDesc: document.getElementById('monsterModalDesc'),
+    monsterStartBtn: document.getElementById('monsterStartBtn'),
+    angelModal: document.getElementById('angelModal'),
+    angelModalSvg: document.getElementById('angelModalSvg'),
+    angelModalDesc: document.getElementById('angelModalDesc'),
+    angelRewardPill: document.getElementById('angelRewardPill'),
+    angelCloseBtn: document.getElementById('angelCloseBtn'),
+    rulesModal: document.getElementById('rulesModal'),
+    rulesCloseBtn: document.getElementById('rulesCloseBtn'),
+    victoryModal: document.getElementById('victoryModal'),
+    victoryHeadline: document.getElementById('victoryHeadline'),
+    podiumList: document.getElementById('podiumList'),
+    playAgainBtn: document.getElementById('playAgainBtn')
+  };
+
+  /* =========================================================
+   * 9. SETUP UI
+   * ========================================================= */
+  function getPlayerCountForMode(mode) {
+    if (mode === '1p' || mode === '2p') return 2;
+    if (mode === '3p') return 3;
+    return 4;
+  }
+
+  function renderSetupPlayers() {
+    const count = getPlayerCountForMode(State.mode);
+    if (State.mode === '1p') {
+      setupDraft[1] = { name: 'Tobot 機械人', avatar: '🤖', isBot: true };
+    } else if (setupDraft[1] && setupDraft[1].isBot) {
+      setupDraft[1] = { name: DEFAULT_NAMES[1], avatar: '👩‍🎓', isBot: false };
+    }
+    els.playersConfig.innerHTML = '';
+    for (let i = 0; i < count; i++) {
+      const cfg = setupDraft[i];
+      const isBot = !!cfg.isBot;
+      const card = document.createElement('div');
+      card.className = 'player-setup-card';
+      card.style.borderColor = PLAYER_COLORS[i] + '66';
+
+      const avatarButtons = isBot
+        ? `<button class="avatar-opt selected" type="button" disabled>🤖</button><span style="font-size:0.78rem;font-weight:700;color:#64748b;align-self:center;">呂小智能機械人（電腦對手）</span>`
+        : AVATAR_POOL.map(av =>
+            `<button class="avatar-opt ${cfg.avatar === av ? 'selected' : ''}" type="button" data-pidx="${i}" data-av="${av}">${av}</button>`
+          ).join('');
+
+      card.innerHTML = `
+        <div class="player-setup-top">
+          <span class="player-color-dot" style="background:${PLAYER_COLORS[i]}"></span>
+          <input class="player-name-input" type="text" maxlength="10" value="${escapeHtml(cfg.name)}" data-pidx="${i}" ${isBot ? 'readonly' : ''} aria-label="玩家 ${i + 1} 名稱">
+        </div>
+        <div class="avatar-row">${avatarButtons}</div>
+      `;
+      els.playersConfig.appendChild(card);
+    }
+
+    els.playersConfig.querySelectorAll('.player-name-input').forEach(inp => {
+      inp.addEventListener('input', e => {
+        const idx = Number(e.target.dataset.pidx);
+        setupDraft[idx].name = e.target.value.trim() || DEFAULT_NAMES[idx];
+      });
+    });
+    els.playersConfig.querySelectorAll('.avatar-opt[data-av]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        Sound.click();
+        const idx = Number(btn.dataset.pidx);
+        setupDraft[idx].avatar = btn.dataset.av;
+        renderSetupPlayers();
+      });
+    });
+  }
+
+  function escapeHtml(s) {
+    return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+
+  els.modeGroup.querySelectorAll('.pill-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      Sound.click();
+      els.modeGroup.querySelectorAll('.pill-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      State.mode = btn.dataset.mode;
+      renderSetupPlayers();
+    });
+  });
+
+  [els.size12Btn, els.size8Btn].forEach(btn => {
+    btn.addEventListener('click', () => {
+      Sound.click();
+      els.size12Btn.classList.remove('active');
+      els.size8Btn.classList.remove('active');
+      btn.classList.add('active');
+      State.boardSize = Number(btn.dataset.size);
+    });
+  });
+
+  [els.diffStdBtn, els.diffEasyBtn].forEach(btn => {
+    btn.addEventListener('click', () => {
+      Sound.click();
+      els.diffStdBtn.classList.remove('active');
+      els.diffEasyBtn.classList.remove('active');
+      btn.classList.add('active');
+      State.difficulty = btn.dataset.diff;
+    });
+  });
+
+  els.startGameBtn.addEventListener('click', () => {
+    Sound.click();
+    startGame();
+  });
+
+  /* =========================================================
+   * 10. GAME INITIALIZATION & TURN FLOW
+   * ========================================================= */
+  function startGame() {
+    clearBotTimers();
+    const count = getPlayerCountForMode(State.mode);
+    State.players = [];
+    for (let i = 0; i < count; i++) {
+      State.players.push({
+        id: i,
+        name: setupDraft[i].name || DEFAULT_NAMES[i],
+        avatar: setupDraft[i].avatar,
+        color: PLAYER_COLORS[i],
+        isBot: !!setupDraft[i].isBot,
+        hp: 5,
+        maxHp: 5,
+        built: 0,
+        coins: 0,
+        resting: false,
+        lastTurnMonster: false,
+        shakeHeart: false
+      });
+    }
+    State.buildings = ALL_BUILDINGS
+      .filter(b => State.boardSize === 12 || b.quick)
+      .map(b => ({ ...b, ownerId: null }));
+
+    State.currentPlayerIdx = 0;
+    State.turnNumber = 1;
+    State.busy = false;
+    State.usedMonsterIds = new Set();
+    State.lastBuiltId = null;
+    State.logs = [];
+    hideAllModals();
+
+    els.setupScreen.classList.add('hidden');
+    els.gameScreen.classList.remove('hidden');
+    els.headerProgressWrap.classList.remove('hidden');
+    els.restartBtn.classList.remove('hidden');
+    els.campusGrid.className = 'campus-grid' + (State.boardSize === 8 ? ' quick-mode' : '');
+
+    addLog(`🎉 45周年重建行動開始！共有 ${State.buildings.length} 棟校園建築等待重建！`);
+    renderAll();
+    beginTurn();
+  }
+
+  function resetToSetup() {
+    clearBotTimers();
+    State.phase = 'SETUP';
+    State.busy = false;
+    State.pendingNextTurn = false;
+    State.pendingRollAfterMonster = false;
+    hideAllModals();
+    els.gameScreen.classList.add('hidden');
+    els.headerProgressWrap.classList.add('hidden');
+    els.restartBtn.classList.add('hidden');
+    els.setupScreen.classList.remove('hidden');
+    renderSetupPlayers();
+  }
+
+  function hideAllModals() {
+    els.monsterModal.classList.add('hidden');
+    els.angelModal.classList.add('hidden');
+    els.rulesModal.classList.add('hidden');
+    els.victoryModal.classList.add('hidden');
+  }
+
+  function beginTurn() {
+    clearBotTimers();
+    State.op = null;
+    State.d1Tens = null; State.d1Ones = null;
+    State.d2Tens = null; State.d2Ones = null;
+    State.num1 = null; State.num2 = null;
+    State.swapped = false;
+    State.expectedAnswer = null;
+    State.inputBuffer = '';
+    State.showHint = false;
+    State.currentMonsterQ = null;
+    State.activeFeedback = null;
+    State.pendingNextTurn = false;
+    State.pendingRollAfterMonster = false;
+    State.busy = false;
+
+    // Medical room skip guard (never infinite loop)
+    let guard = 0;
+    while (currentPlayer().resting && guard < State.players.length) {
+      const p = currentPlayer();
+      p.resting = false;
+      p.hp = 3;
+      addLog(`🏥 ${p.name} 在醫療室休息好了，回復至 3 顆 ❤️！`);
+      State.currentPlayerIdx = (State.currentPlayerIdx + 1) % State.players.length;
+      if (State.currentPlayerIdx === 0) State.turnNumber++;
+      guard++;
+    }
+    if (guard >= State.players.length) {
+      currentPlayer().hp = Math.max(currentPlayer().hp, 3);
+      currentPlayer().resting = false;
+    }
+
+    const p = currentPlayer();
+    State.phase = 'START_TURN';
+    renderAll();
+
+    // Monster ambush check (~28% after Turn 1, only when at least 1 building is built, never twice in a row for same player)
+    const hasBuiltBuilding = State.buildings.some(b => b.ownerId !== null);
+    const canMonster = hasBuiltBuilding && State.turnNumber >= 1 && !(State.turnNumber === 1 && State.currentPlayerIdx === 0) && !p.lastTurnMonster;
+    const triggerMonster = canMonster && Math.random() < 0.28;
+
+    if (triggerMonster) {
+      p.lastTurnMonster = true;
+      const q = pickMonsterQuestion();
+      State.currentMonsterQ = q;
+      State.phase = 'MONSTER_INTRO';
+      Sound.monster();
+      addLog(`👾 怪獸突襲！${q.monsterName} 攔住了 ${p.name}！`);
+      showMonsterIntro(q, p);
+    } else {
+      p.lastTurnMonster = false;
+      State.phase = 'WAIT_OP_ROLL';
+      renderAll();
+      if (p.isBot) {
+        scheduleBot(() => doRollOperator(), 850);
+      }
+    }
+  }
+
+  function pickMonsterQuestion() {
+    let available = MONSTER_BANK.filter(q => !State.usedMonsterIds.has(q.id));
+    if (available.length === 0) {
+      State.usedMonsterIds.clear();
+      available = MONSTER_BANK;
+    }
+    const q = available[randInt(0, available.length - 1)];
+    State.usedMonsterIds.add(q.id);
+    return q;
+  }
+
+  function showMonsterIntro(q, p) {
+    els.monsterModalSvg.innerHTML = getMonsterSVG(q.category);
+    els.monsterModalTag.textContent = `⚠️ ${q.topicLabel} 突襲！`;
+    els.monsterModalName.textContent = `${q.monsterName} 出現了！`;
+    els.monsterModalDesc.innerHTML = `哇！<strong>${escapeHtml(p.name)}</strong> 在校園遇見了 <strong>${q.monsterName}</strong>！<br>只要答對這條小二「${q.topicLabel}」題目，就可以擊退怪獸守護校園；答錯會被怪獸<strong>破壞 1 棟已建成的建築</strong>！不論勝負，之後都會繼續你的回合擲骰建屋。`;
+    els.monsterStartBtn.textContent = p.isBot ? '🤖 看 Tobot 迎戰' : '⚔️ 迎戰怪獸！';
+    els.monsterModal.classList.remove('hidden');
+    if (p.isBot) {
+      scheduleBot(() => startMonsterQuestion(), 1600);
+    }
+  }
+
+  els.monsterStartBtn.addEventListener('click', () => {
+    Sound.click();
+    startMonsterQuestion();
+  });
+
+  function startMonsterQuestion() {
+    clearBotTimers();
+    els.monsterModal.classList.add('hidden');
+    State.phase = 'MONSTER_QUESTION';
+    State.busy = false;
+    State.activeFeedback = null;
+    renderAll();
+
+    const p = currentPlayer();
+    if (p.isBot) {
+      scheduleBot(() => {
+        const q = State.currentMonsterQ;
+        const botCorrect = Math.random() < 0.72;
+        let pickIdx = q.answerIndex;
+        if (!botCorrect) {
+          const wrongs = [0, 1, 2, 3].filter(i => i !== q.answerIndex);
+          pickIdx = wrongs[randInt(0, wrongs.length - 1)];
+        }
+        handleMonsterAnswer(pickIdx);
+      }, 1500);
+    }
+  }
+
+  function advanceTurn() {
+    clearBotTimers();
+    State.activeFeedback = null;
+    State.pendingNextTurn = false;
+    State.pendingRollAfterMonster = false;
+    State.busy = false;
+    if (checkAllBuilt()) {
+      showVictory();
+      return;
+    }
+    State.currentPlayerIdx = (State.currentPlayerIdx + 1) % State.players.length;
+    if (State.currentPlayerIdx === 0) State.turnNumber++;
+    beginTurn();
+  }
+
+  function checkAllBuilt() {
+    return State.buildings.every(b => b.ownerId !== null);
+  }
+
+  /* =========================================================
+   * 11. DICE ROLL ACTIONS
+   * ========================================================= */
+  function doRollOperator() {
+    if (State.busy || State.phase !== 'WAIT_OP_ROLL') return;
+    State.busy = true;
+    Sound.roll();
+    const opEl = document.getElementById('opDieEl');
+    const ops = ['+', '−', '×'];
+    const internalOps = ['+', '-', '×'];
+    if (opEl) opEl.classList.add('rolling');
+
+    let ticks = 0;
+    const iv = setInterval(() => {
+      if (opEl) opEl.textContent = ops[ticks % 3];
+      ticks++;
+      if (ticks >= 10) {
+        clearInterval(iv);
+        const pick = randInt(0, 2);
+        State.op = internalOps[pick];
+        if (opEl) {
+          opEl.classList.remove('rolling');
+          opEl.textContent = ops[pick];
+        }
+        addLog(`🎲 ${currentPlayer().name} 擲出運算符號：${ops[pick]}`);
+        setTimeout(() => {
+          State.busy = false;
+          State.phase = 'WAIT_NUM1_ROLL';
+          renderAll();
+          if (currentPlayer().isBot) {
+            scheduleBot(() => doRollNum1(), 850);
+          }
+        }, 550);
+      }
+    }, 65);
+  }
+
+  function doRollNum1() {
+    if (State.busy || State.phase !== 'WAIT_NUM1_ROLL') return;
+    State.busy = true;
+    Sound.roll();
+    const isMul = State.op === '×';
+    const tensEl = document.getElementById('d1TensVal');
+    const onesEl = document.getElementById('d1OnesVal');
+    const d1Wrap = document.getElementById('d1Wrap');
+    if (d1Wrap) d1Wrap.querySelectorAll('.d10-die').forEach(el => el.classList.add('rolling'));
+
+    let ticks = 0;
+    const iv = setInterval(() => {
+      if (!isMul && tensEl) tensEl.textContent = randInt(1, 9);
+      if (onesEl) onesEl.textContent = isMul ? randInt(1, 9) : randInt(0, 9);
+      ticks++;
+      if (ticks >= 10) {
+        clearInterval(iv);
+        if (d1Wrap) d1Wrap.querySelectorAll('.d10-die').forEach(el => el.classList.remove('rolling'));
+        if (isMul) {
+          const v = randInt(1, 9);
+          State.d1Tens = null;
+          State.d1Ones = v;
+          State.num1 = v;
+          if (onesEl) onesEl.textContent = v;
+        } else {
+          const t = (State.difficulty === 'easy' && State.op === '+') ? randInt(1, 7) : randInt(1, 9);
+          const o = randInt(0, 9);
+          State.d1Tens = t;
+          State.d1Ones = o;
+          State.num1 = t * 10 + o;
+          if (tensEl) tensEl.textContent = t;
+          if (onesEl) onesEl.textContent = o;
+        }
+        setTimeout(() => {
+          State.busy = false;
+          State.phase = 'WAIT_NUM2_ROLL';
+          renderAll();
+          if (currentPlayer().isBot) {
+            scheduleBot(() => doRollNum2(), 850);
+          }
+        }, 550);
+      }
+    }, 65);
+  }
+
+  function doRollNum2() {
+    if (State.busy || State.phase !== 'WAIT_NUM2_ROLL') return;
+    State.busy = true;
+    Sound.roll();
+    const isMul = State.op === '×';
+    const tensEl = document.getElementById('d2TensVal');
+    const onesEl = document.getElementById('d2OnesVal');
+    const d2Wrap = document.getElementById('d2Wrap');
+    if (d2Wrap) d2Wrap.querySelectorAll('.d10-die').forEach(el => el.classList.add('rolling'));
+
+    let ticks = 0;
+    const iv = setInterval(() => {
+      if (!isMul && tensEl) tensEl.textContent = randInt(1, 9);
+      if (onesEl) onesEl.textContent = isMul ? randInt(1, 9) : randInt(0, 9);
+      ticks++;
+      if (ticks >= 10) {
+        clearInterval(iv);
+        if (d2Wrap) d2Wrap.querySelectorAll('.d10-die').forEach(el => el.classList.remove('rolling'));
+        if (isMul) {
+          const v = randInt(1, 9);
+          State.d2Tens = null;
+          State.d2Ones = v;
+          State.num2 = v;
+          State.swapped = false;
+          State.expectedAnswer = State.num1 * State.num2;
+          if (onesEl) onesEl.textContent = v;
+        } else {
+          let t2Max = 9;
+          if (State.difficulty === 'easy' && State.op === '+') {
+            t2Max = Math.max(1, Math.floor((99 - State.num1) / 10));
+          }
+          const t2 = randInt(1, t2Max);
+          let o2Max = 9;
+          if (State.difficulty === 'easy' && State.op === '+' && State.num1 + t2 * 10 + 9 > 99) {
+            o2Max = Math.max(0, 99 - (State.num1 + t2 * 10));
+          }
+          const o2 = randInt(0, o2Max);
+          const raw2 = t2 * 10 + o2;
+          State.d2Tens = t2;
+          State.d2Ones = o2;
+          if (tensEl) tensEl.textContent = t2;
+          if (onesEl) onesEl.textContent = o2;
+
+          if (State.op === '-' && State.num1 < raw2) {
+            State.num2 = State.num1;
+            State.num1 = raw2;
+            State.swapped = true;
+          } else {
+            State.num2 = raw2;
+            State.swapped = false;
+          }
+          State.expectedAnswer = State.op === '+' ? State.num1 + State.num2 : State.num1 - State.num2;
+        }
+        setTimeout(() => {
+          State.busy = false;
+          State.phase = 'WAIT_ANSWER';
+          State.inputBuffer = '';
+          State.showHint = false;
+          renderAll();
+          if (currentPlayer().isBot) {
+            scheduleBot(() => botSubmitArithmetic(), 1300);
+          }
+        }, 550);
+      }
+    }, 65);
+  }
+
+  function botSubmitArithmetic() {
+    const botCorrect = Math.random() < 0.78;
+    const ans = botCorrect ? State.expectedAnswer : Math.max(0, State.expectedAnswer + (Math.random() < 0.5 ? 10 : 1));
+    State.inputBuffer = String(ans);
+    submitArithmeticAnswer();
+  }
+
+  /* =========================================================
+   * 12. ANSWER CHECKING
+   * ========================================================= */
+  function getArithmeticExplanation() {
+    const a = State.num1, b = State.num2, ans = State.expectedAnswer;
+    if (State.op === '+') {
+      const onesSum = (a % 10) + (b % 10);
+      const tensSum = Math.floor(a / 10) * 10 + Math.floor(b / 10) * 10;
+      return `先算十位：${Math.floor(a / 10) * 10} + ${Math.floor(b / 10) * 10} = ${tensSum}，再算個位：${a % 10} + ${b % 10} = ${onesSum}，合起來 ${tensSum} + ${onesSum} = <strong>${ans}</strong>！`;
+    }
+    if (State.op === '-') {
+      return `由 ${a} 減去 ${b}：可先減十位 ${Math.floor(b / 10) * 10} 得 ${a - Math.floor(b / 10) * 10}，再減個位 ${b % 10}，答案是 <strong>${ans}</strong>！`;
+    }
+    return `乘法口訣：${a} × ${b} = <strong>${ans}</strong>！（表示 ${a} 個 ${b} 相加）`;
+  }
+
+  function submitArithmeticAnswer() {
+    if (State.busy || State.phase !== 'WAIT_ANSWER') return;
+    if (State.inputBuffer === '') return;
+    State.busy = true;
+    const userVal = parseInt(State.inputBuffer, 10);
+    const p = currentPlayer();
+    const sym = State.op === '-' ? '−' : State.op;
+
+    if (userVal === State.expectedAnswer) {
+      Sound.correct();
+      Confetti.burst(38, 0.45);
+      p.coins += 1;
+      addLog(`✅ ${p.name} 答對 ${State.num1} ${sym} ${State.num2} = ${State.expectedAnswer}，獲得 +1 星星幣！`);
+      State.activeFeedback = {
+        type: 'ok',
+        html: `🎉 <strong>答對了！太棒了！</strong><br>${State.num1} ${sym} ${State.num2} = <strong>${State.expectedAnswer}</strong><br>獲得 <strong>+1 呂明才星星幣 🌟</strong>，請在左邊校園地圖選擇 <strong>1 棟建築</strong> 進行重建！`
+      };
+      State.phase = 'WAIT_BUILD';
+      State.busy = false;
+      renderAll();
+      if (p.isBot) {
+        scheduleBot(() => botPickBuilding(), 1200);
+      }
+    } else {
+      Sound.wrong();
+      deductHp(p);
+      addLog(`❌ ${p.name} 答錯 ${State.num1} ${sym} ${State.num2}（輸入 ${userVal}，正確 ${State.expectedAnswer}），扣除 1 顆 ❤️`);
+      let extra = p.resting ? `<br>🏥 <strong>${escapeHtml(p.name)}</strong> 生命值歸零，下回合到醫療室休息，之後自動回復至 3 顆 ❤️！` : '';
+      State.activeFeedback = {
+        type: 'err',
+        html: `💪 <strong>再接再厲！</strong>你的答案是 ${userVal}。<br>${getArithmeticExplanation()}<br>扣除 1 顆 ❤️。${extra}`
+      };
+      State.pendingNextTurn = true;
+      renderAll();
+      if (p.isBot) {
+        scheduleBot(() => { State.pendingNextTurn = false; advanceTurn(); }, 1800);
+      }
+    }
+  }
+
+  function proceedToRollAfterMonster() {
+    clearBotTimers();
+    State.pendingRollAfterMonster = false;
+    State.activeFeedback = null;
+    State.busy = false;
+    State.phase = 'WAIT_OP_ROLL';
+    renderAll();
+    if (currentPlayer() && currentPlayer().isBot) {
+      scheduleBot(() => doRollOperator(), 850);
+    }
+  }
+
+  function destroyOneBuildingForMonster(p) {
+    const builtAll = State.buildings.filter(b => b.ownerId !== null);
+    if (builtAll.length === 0) return null;
+    const ownBuilt = builtAll.filter(b => b.ownerId === p.id);
+    const pool = ownBuilt.length > 0 ? ownBuilt : builtAll;
+    const target = pool[randInt(0, pool.length - 1)];
+    const owner = State.players.find(pl => pl.id === target.ownerId);
+    target.ownerId = null;
+    if (owner) owner.built = Math.max(0, owner.built - 1);
+    if (State.lastBuiltId === target.id) State.lastBuiltId = null;
+    return { building: target, owner };
+  }
+
+  function handleMonsterAnswer(choiceIdx) {
+    if (State.busy || State.phase !== 'MONSTER_QUESTION') return;
+    State.busy = true;
+    const q = State.currentMonsterQ;
+    const p = currentPlayer();
+    const btns = els.stageBody.querySelectorAll('.mcq-btn');
+    btns.forEach((b, idx) => {
+      b.disabled = true;
+      if (idx === q.answerIndex) b.classList.add('correct');
+      else if (idx === choiceIdx) b.classList.add('wrong');
+    });
+
+    if (choiceIdx === q.answerIndex) {
+      Sound.correct();
+      Confetti.burst(42, 0.45);
+      p.coins += 1;
+      addLog(`⚔️ ${p.name} 擊退了 ${q.monsterName}（${q.topicLabel}），守護了校園！獲得 +1 星星幣（繼續擲骰建屋）`);
+      State.activeFeedback = {
+        type: 'ok',
+        html: `⚔️ <strong>成功擊退 ${q.monsterName}！</strong><br>${q.explain}<br>獲得守護獎勵 <strong>+1 呂明才星星幣 🌟</strong>（擊退怪獸不會直接建屋）。<br>成功守護校園！現在回到你的回合，繼續擲骰重建校園！`
+      };
+      State.pendingRollAfterMonster = true;
+      renderAll();
+      if (p.isBot) {
+        scheduleBot(() => proceedToRollAfterMonster(), 1600);
+      }
+    } else {
+      Sound.wrong();
+      const destroyed = destroyOneBuildingForMonster(p);
+      let destroyHtml = '';
+      if (destroyed) {
+        const ownerName = destroyed.owner ? escapeHtml(destroyed.owner.name) : '';
+        const ownerTag = destroyed.owner ? `（${ownerName} 的建築）` : '';
+        addLog(`💥 ${q.monsterName} 破壞了「${destroyed.building.special ? '⭐' : ''}${destroyed.building.name}」！`);
+        destroyHtml = `💥 <strong>${q.monsterName} 破壞了「${destroyed.building.special ? '⭐' : ''}${escapeHtml(destroyed.building.name)}」${ownerTag}！</strong>`;
+      } else {
+        addLog(`💥 ${p.name} 未能擊退 ${q.monsterName}，幸好目前還沒有建成建築可破壞。`);
+        destroyHtml = `幸好校園目前還沒有已建成的建築被破壞。`;
+      }
+      State.activeFeedback = {
+        type: 'err',
+        html: `😢 <strong>未能擊退 ${q.monsterName}！</strong><br>${q.explain}<br>${destroyHtml}<br>別氣餒，現在回到你的回合，繼續擲骰重建校園吧！`
+      };
+      State.pendingRollAfterMonster = true;
+      renderAll();
+      if (p.isBot) {
+        scheduleBot(() => proceedToRollAfterMonster(), 1800);
+      }
+    }
+  }
+
+  function deductHp(p) {
+    p.hp = Math.max(0, p.hp - 1);
+    p.shakeHeart = true;
+    setTimeout(() => { p.shakeHeart = false; renderScoreboard(); }, 500);
+    if (p.hp === 0) {
+      p.resting = true;
+    }
+  }
+
+  /* =========================================================
+   * 13. BUILDING & ANGEL BLESSING
+   * ========================================================= */
+  function botPickBuilding() {
+    if (State.phase !== 'WAIT_BUILD') return;
+    const p = currentPlayer();
+    const unbuilt = State.buildings.filter(b => b.ownerId === null);
+    if (unbuilt.length === 0) return;
+    const specials = unbuilt.filter(b => b.special);
+    let target;
+    if (specials.length > 0 && (p.hp <= 3 || Math.random() < 0.45)) {
+      target = specials[randInt(0, specials.length - 1)];
+    } else {
+      target = unbuilt[randInt(0, unbuilt.length - 1)];
+    }
+    buildOnPlot(target.id);
+  }
+
+  function buildOnPlot(buildingId) {
+    if (State.phase !== 'WAIT_BUILD' || State.busy) return;
+    const b = State.buildings.find(x => x.id === buildingId);
+    if (!b || b.ownerId !== null) return;
+
+    State.busy = true;
+    const p = currentPlayer();
+    b.ownerId = p.id;
+    p.built += 1;
+    State.lastBuiltId = b.id;
+    State.activeFeedback = null;
+    Sound.build();
+    Confetti.burst(b.special ? 65 : 35, 0.4);
+    addLog(`🏗️ ${p.name} 成功重建「${b.special ? '⭐' : ''}${b.name}」！`);
+    renderAll();
+
+    if (b.special) {
+      setTimeout(() => {
+        State.phase = 'ANGEL_BLESSING';
+        showAngelBlessing(p, b);
+      }, 450);
+    } else {
+      setTimeout(() => {
+        advanceTurn();
+      }, 850);
+    }
+  }
+
+  function showAngelBlessing(p, b) {
+    Sound.angel();
+    const msg = ANGEL_MESSAGES[randInt(0, ANGEL_MESSAGES.length - 1)];
+    let rewardText = '';
+    if (p.hp < p.maxHp) {
+      p.hp += 1;
+      rewardText = `❤️ 生命值 +1（現有 ${p.hp} / ${p.maxHp}）`;
+      addLog(`😇 守護天使祝福 ${p.name}，回復 +1 顆 ❤️！`);
+    } else {
+      p.coins += 1;
+      rewardText = `🌟 滿血獎勵：額外星星幣 +1（共 ${p.coins} 枚）`;
+      addLog(`😇 守護天使祝福滿血的 ${p.name}，贈送 +1 呂明才星星幣！`);
+    }
+    els.angelModalSvg.innerHTML = getAngelSVG();
+    els.angelModalDesc.innerHTML = `<strong>${escapeHtml(p.name)}</strong> 成功重建了特別建築「<strong>⭐${b.name}</strong>」！<br>${msg}`;
+    els.angelRewardPill.textContent = rewardText;
+    els.angelCloseBtn.textContent = p.isBot ? '繼續比賽！' : '🙏 感謝天使祝福！';
+    els.angelModal.classList.remove('hidden');
+    renderScoreboard();
+    if (p.isBot) {
+      scheduleBot(() => closeAngelModal(), 2000);
+    }
+  }
+
+  function closeAngelModal() {
+    clearBotTimers();
+    els.angelModal.classList.add('hidden');
+    advanceTurn();
+  }
+  els.angelCloseBtn.addEventListener('click', () => {
+    Sound.click();
+    closeAngelModal();
+  });
+
+  /* =========================================================
+   * 14. VICTORY MODAL
+   * ========================================================= */
+  function showVictory() {
+    clearBotTimers();
+    State.phase = 'GAME_OVER';
+    Sound.victory();
+    Confetti.burst(110, 0.3);
+    setTimeout(() => Confetti.burst(80, 0.4), 500);
+
+    const ranked = [...State.players].sort((a, b) => {
+      if (b.built !== a.built) return b.built - a.built;
+      if (b.coins !== a.coins) return b.coins - a.coins;
+      return b.hp - a.hp;
+    });
+    const top = ranked[0];
+    const isTie = ranked.length > 1 && ranked[1].built === top.built && ranked[1].coins === top.coins && ranked[1].hp === top.hp;
+    els.victoryHeadline.textContent = isTie
+      ? `恭喜多位同學同分榮獲「呂小45周年超級建築師」！`
+      : `👑 恭喜「${top.name}」榮獲「呂小45周年超級建築師」！`;
+
+    const medals = ['🥇', '🥈', '🥉', '🎖️'];
+    els.podiumList.innerHTML = ranked.map((p, idx) => `
+      <div class="podium-row ${idx === 0 ? 'rank-1' : ''}">
+        <div class="podium-left">
+          <span style="font-size:1.45rem;">${medals[idx] || '🏅'}</span>
+          <span style="font-size:1.35rem;">${p.avatar}</span>
+          <span style="color:${p.color};font-size:1rem;">${escapeHtml(p.name)}</span>
+        </div>
+        <div class="podium-right">
+          🏗️ <strong>${p.built}</strong> 棟 ｜ 🌟 ${p.coins} ｜ ❤️ ${p.hp}
+        </div>
+      </div>
+    `).join('');
+
+    els.victoryModal.classList.remove('hidden');
+    renderAll();
+  }
+
+  /* =========================================================
+   * 15. RENDERING
+   * ========================================================= */
+  function renderAll() {
+    renderHeaderProgress();
+    renderCampusMap();
+    renderScoreboard();
+    renderStage();
+    renderLog();
+  }
+
+  function renderHeaderProgress() {
+    const builtCount = State.buildings.filter(b => b.ownerId !== null).length;
+    const total = State.buildings.length || 12;
+    els.progressText.textContent = `${builtCount} / ${total}`;
+    els.progressFill.style.width = `${Math.round((builtCount / total) * 100)}%`;
+  }
+
+  function renderCampusMap() {
+    const selectable = State.phase === 'WAIT_BUILD' && !currentPlayer().isBot;
+    els.buildBanner.classList.toggle('hidden', State.phase !== 'WAIT_BUILD');
+    if (State.phase === 'WAIT_BUILD') {
+      els.buildBanner.textContent = currentPlayer().isBot
+        ? `🤖 ${currentPlayer().name} 正在挑選要重建的校園建築…`
+        : `🏗️ ${currentPlayer().name} 答對了！請點選一塊發亮的空地重建校園（⭐ 可召喚天使加血）！`;
+    }
+
+    els.campusGrid.innerHTML = State.buildings.map(b => {
+      const owner = b.ownerId !== null ? State.players.find(p => p.id === b.ownerId) : null;
+      const isBuilt = !!owner;
+      const classes = [
+        'building-card',
+        b.special ? 'special' : '',
+        isBuilt ? 'built' : '',
+        (!isBuilt && selectable) ? 'selectable' : '',
+        (State.lastBuiltId === b.id && isBuilt) ? 'just-built' : ''
+      ].filter(Boolean).join(' ');
+
+      const ribbon = b.special ? `<div class="special-ribbon">⭐ 天使祝福</div>` : '';
+      const badge = isBuilt
+        ? `<div class="owner-badge" style="background:${owner.color}">${owner.avatar}</div>`
+        : '';
+      const status = isBuilt
+        ? `由 ${escapeHtml(owner.name)} 重建`
+        : (selectable ? '點我建造！' : '待重建');
+
+      return `
+        <div class="${classes}" data-bid="${b.id}" role="${(!isBuilt && selectable) ? 'button' : 'group'}" tabindex="${(!isBuilt && selectable) ? '0' : '-1'}" title="${b.desc}">
+          ${ribbon}
+          ${badge}
+          <div class="building-svg-box">${isBuilt ? getBuiltBuildingSVG(b.id) : getRuinedBuildingSVG(b.special)}</div>
+          <div class="building-name">${escapeHtml(b.name)}</div>
+          <div class="building-status">${status}</div>
+        </div>
+      `;
+    }).join('');
+
+    if (selectable) {
+      els.campusGrid.querySelectorAll('.building-card.selectable').forEach(card => {
+        const handler = () => buildOnPlot(card.dataset.bid);
+        card.addEventListener('click', handler);
+        card.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); handler(); } });
+      });
+    }
+  }
+
+  function renderScoreboard() {
+    els.roundLabel.textContent = `第 ${State.turnNumber} 回合`;
+    els.scoreboard.innerHTML = State.players.map((p, idx) => {
+      const active = idx === State.currentPlayerIdx && State.phase !== 'GAME_OVER';
+      const hearts = '❤️'.repeat(p.hp) + '🤍'.repeat(p.maxHp - p.hp);
+      return `
+        <div class="player-card ${active ? 'active' : ''} ${p.resting ? 'resting' : ''}" style="${active ? `border-color:${p.color}` : ''}">
+          ${active ? `<span class="p-turn-tag" style="background:${p.color}">輪到你</span>` : ''}
+          ${p.resting ? `<span class="p-turn-tag" style="background:#dc2626">休息中</span>` : ''}
+          <div class="p-row-top">
+            <div class="p-avatar">${p.avatar}</div>
+            <div class="p-name">${escapeHtml(p.name)}</div>
+          </div>
+          <div class="p-hearts ${p.shakeHeart ? 'shake' : ''}" aria-label="生命值 ${p.hp}">${hearts}</div>
+          <div class="p-stats">
+            <span>🏗️ ${p.built} 棟</span>
+            <span>🌟 ${p.coins}</span>
+          </div>
+        </div>
+      `;
+    }).join('');
+  }
+
+  function renderLog() {
+    els.logList.innerHTML = State.logs.map(t => `<div class="log-item">${escapeHtml(t)}</div>`).join('');
+  }
+
+  function renderStepTracker(step) {
+    // step: 1 op, 2 num1, 3 num2, 4 ans
+    const labels = ['1. 符號骰', '2. 第一數', '3. 第二數', '4. 作答建屋'];
+    return `<div class="step-tracker">${labels.map((lbl, i) => {
+      const s = i + 1;
+      const cls = s < step ? 'done' : (s === step ? 'active' : '');
+      return `<span class="step-chip ${cls}">${lbl}</span>`;
+    }).join('')}</div>`;
+  }
+
+  function renderStage() {
+    const p = currentPlayer();
+    if (!p) return;
+    const isBot = p.isBot;
+    const sym = State.op === '-' ? '−' : (State.op || '?');
+    const isMul = State.op === '×';
+    els.hintToggleBtn.classList.toggle('hidden', State.phase !== 'WAIT_ANSWER' || isBot);
+
+    const turnPillHtml = `<div class="turn-pill" style="background:${p.color}">${p.avatar} ${escapeHtml(p.name)} 的回合</div>`;
+
+    // Monster resolution pause screen waiting to continue normal dice roll
+    if (State.pendingRollAfterMonster && State.activeFeedback) {
+      els.stageTitle.textContent = '⚔️ 怪獸事件結果';
+      els.stageBody.innerHTML = `
+        ${turnPillHtml}
+        <div class="feedback-box ${State.activeFeedback.type}">${State.activeFeedback.html}</div>
+        ${isBot
+          ? `<div class="stage-instruction">準備繼續 ${escapeHtml(p.name)} 的擲骰回合…</div>`
+          : `<button class="action-btn gold" id="continueToRollBtn" type="button">🎲 繼續擲符號骰</button>`}
+      `;
+      const btn = document.getElementById('continueToRollBtn');
+      if (btn) btn.addEventListener('click', () => {
+        Sound.click();
+        proceedToRollAfterMonster();
+      });
+      return;
+    }
+
+    // Wrong answer pause screen waiting for Next Turn button
+    if (State.pendingNextTurn && State.activeFeedback) {
+      els.stageTitle.textContent = '📢 回合結果';
+      els.stageBody.innerHTML = `
+        ${turnPillHtml}
+        <div class="feedback-box ${State.activeFeedback.type}">${State.activeFeedback.html}</div>
+        ${isBot
+          ? `<div class="stage-instruction">準備切換下一位建築師…</div>`
+          : `<button class="action-btn" id="nextTurnBtn" type="button">➡️ 下一位玩家</button>`}
+      `;
+      const btn = document.getElementById('nextTurnBtn');
+      if (btn) btn.addEventListener('click', () => {
+        Sound.click();
+        State.pendingNextTurn = false;
+        advanceTurn();
+      });
+      return;
+    }
+
+    if (State.phase === 'WAIT_OP_ROLL') {
+      els.stageTitle.textContent = '🎲 擲運算符號骰';
+      els.stageBody.innerHTML = `
+        ${turnPillHtml}
+        ${renderStepTracker(1)}
+        <div class="stage-instruction">${isBot ? 'Tobot 正在擲運算符號骰…' : '請先擲骰，決定這回合是 <strong>加法 (+)</strong>、<strong>減法 (−)</strong> 還是 <strong>乘法 (×)</strong>！'}</div>
+        <div class="dice-row">
+          <div class="die-box">
+            <div class="op-die" id="opDieEl">?</div>
+            <div class="die-label">運算符號骰 (+ / − / ×)</div>
+          </div>
+        </div>
+        ${isBot ? '' : `<button class="action-btn gold" id="rollOpBtn" type="button">🎲 擲符號骰！</button>`}
+      `;
+      const btn = document.getElementById('rollOpBtn');
+      if (btn) btn.addEventListener('click', doRollOperator);
+      return;
+    }
+
+    if (State.phase === 'WAIT_NUM1_ROLL') {
+      els.stageTitle.textContent = '🔢 第一次擲 10 面骰';
+      els.stageBody.innerHTML = `
+        ${turnPillHtml}
+        ${renderStepTracker(2)}
+        <div class="rolled-summary">運算符號：<span style="font-size:1.35rem;color:#d97706;">${sym}</span></div>
+        <div class="stage-instruction">
+          ${isMul
+            ? '乘法題！請擲 <strong>1 顆 10 面骰</strong>，決定 <strong>第一個一位數</strong>（1–9）。'
+            : '請擲 <strong>2 顆 10 面骰</strong>（十位＋個位），組成 <strong>第一個兩位數</strong>！'}
+        </div>
+        <div class="dice-row" id="d1Wrap">
+          ${isMul ? '' : `<div class="die-box"><div class="d10-die">${d10SVG('#2563eb', '#1e3a8a')}<span id="d1TensVal">?</span></div><div class="die-label">十位骰 (1–9)</div></div>`}
+          <div class="die-box"><div class="d10-die">${d10SVG('#0ea5e9', '#0369a1')}<span id="d1OnesVal">?</span></div><div class="die-label">${isMul ? '個位骰 (1–9)' : '個位骰 (0–9)'}</div></div>
+        </div>
+        ${isBot ? '' : `<button class="action-btn" id="rollN1Btn" type="button">🎲 擲出第一個數！</button>`}
+      `;
+      const btn = document.getElementById('rollN1Btn');
+      if (btn) btn.addEventListener('click', doRollNum1);
+      return;
+    }
+
+    if (State.phase === 'WAIT_NUM2_ROLL') {
+      els.stageTitle.textContent = '🔢 第二次擲 10 面骰';
+      els.stageBody.innerHTML = `
+        ${turnPillHtml}
+        ${renderStepTracker(3)}
+        <div class="rolled-summary">${State.num1} <span style="color:#d97706;font-size:1.3rem;">${sym}</span> ?</div>
+        <div class="stage-instruction">
+          ${isMul
+            ? '再擲一次 <strong>1 顆 10 面骰</strong>，決定 <strong>第二個一位數</strong>（1–9）。'
+            : '再擲一次 <strong>2 顆 10 面骰</strong>（十位＋個位），組成 <strong>第二個兩位數</strong>！'}
+        </div>
+        <div class="dice-row" id="d2Wrap">
+          ${isMul ? '' : `<div class="die-box"><div class="d10-die">${d10SVG('#ec4899', '#9d174d')}<span id="d2TensVal">?</span></div><div class="die-label">十位骰 (1–9)</div></div>`}
+          <div class="die-box"><div class="d10-die">${d10SVG('#f59e0b', '#b45309')}<span id="d2OnesVal">?</span></div><div class="die-label">${isMul ? '個位骰 (1–9)' : '個位骰 (0–9)'}</div></div>
+        </div>
+        ${isBot ? '' : `<button class="action-btn" id="rollN2Btn" type="button">🎲 擲出第二個數！</button>`}
+      `;
+      const btn = document.getElementById('rollN2Btn');
+      if (btn) btn.addEventListener('click', doRollNum2);
+      return;
+    }
+
+    if (State.phase === 'WAIT_ANSWER') {
+      els.stageTitle.textContent = '✏️ 計算並作答';
+      let hintHtml = '';
+      if (State.showHint) {
+        if (State.op === '+') {
+          hintHtml = `<div class="hint-box">💡 小提示：十位加十位（${Math.floor(State.num1 / 10) * 10} + ${Math.floor(State.num2 / 10) * 10} = ${Math.floor(State.num1 / 10) * 10 + Math.floor(State.num2 / 10) * 10}），個位加個位（${State.num1 % 10} + ${State.num2 % 10} = ${State.num1 % 10 + State.num2 % 10}），再合起來！</div>`;
+        } else if (State.op === '-') {
+          hintHtml = `<div class="hint-box">💡 小提示：先從 ${State.num1} 減去 ${Math.floor(State.num2 / 10) * 10}（得 ${State.num1 - Math.floor(State.num2 / 10) * 10}），再減去 ${State.num2 % 10}！</div>`;
+        } else {
+          hintHtml = `<div class="hint-box">💡 小提示：${State.num1} × ${State.num2} 就是 <strong>${State.num1} 個 ${State.num2}</strong> 加起來！</div>`;
+        }
+      }
+      els.stageBody.innerHTML = `
+        ${turnPillHtml}
+        ${renderStepTracker(4)}
+        ${State.swapped ? `<div class="swap-note">🔄 已自動調整為大數減細數！</div>` : ''}
+        <div class="equation-card">
+          <div class="equation-text">
+            <span>${State.num1}</span>
+            <span style="color:#d97706;">${sym}</span>
+            <span>${State.num2}</span>
+            <span>=</span>
+            <span class="answer-slot" id="ansDisplay">${State.inputBuffer || '?'}</span>
+          </div>
+          ${hintHtml}
+        </div>
+        ${isBot ? `<div class="stage-instruction">🤖 Tobot 正在努力心算中…</div>` : renderKeypad()}
+      `;
+      if (!isBot) bindKeypad();
+      return;
+    }
+
+    if (State.phase === 'MONSTER_QUESTION') {
+      const q = State.currentMonsterQ;
+      els.stageTitle.textContent = `⚔️ ${q.monsterName} 挑戰`;
+      let visualHtml = '';
+      if (q.visualType === 'ruler') visualHtml = renderRulerSVG(q.visualData);
+      else if (q.visualType === 'clock') visualHtml = renderClockSVG(q.visualData);
+      else if (q.visualType === 'calendar') visualHtml = renderCalendarSVG(q.visualData);
+      else if (q.visualType === 'money') visualHtml = renderMoneySVG(q.visualData);
+
+      els.stageBody.innerHTML = `
+        ${turnPillHtml}
+        <div class="monster-stage">
+          <div class="monster-badge">👾 ${q.monsterName} · ${q.topicLabel}</div>
+          <div class="monster-visual-card">${visualHtml}</div>
+          <div class="monster-q-text">${escapeHtml(q.q)}</div>
+          <div class="mcq-grid">
+            ${q.options.map((opt, idx) => `<button class="mcq-btn" type="button" data-idx="${idx}" ${isBot ? 'disabled' : ''}>${escapeHtml(opt)}</button>`).join('')}
+          </div>
+          ${isBot ? `<div class="stage-instruction" style="font-size:0.85rem;">🤖 Tobot 正在觀察題目並作答…</div>` : ''}
+        </div>
+      `;
+      if (!isBot) {
+        els.stageBody.querySelectorAll('.mcq-btn').forEach(btn => {
+          btn.addEventListener('click', () => handleMonsterAnswer(Number(btn.dataset.idx)));
+        });
+      }
+      return;
+    }
+
+    if (State.phase === 'WAIT_BUILD') {
+      els.stageTitle.textContent = '🏗️ 選擇建築重建';
+      els.stageBody.innerHTML = `
+        ${turnPillHtml}
+        ${State.activeFeedback ? `<div class="feedback-box ${State.activeFeedback.type}">${State.activeFeedback.html}</div>` : ''}
+        <div style="font-size:2.4rem;">👈🏫</div>
+        <div class="stage-instruction">
+          ${isBot
+            ? `🤖 ${escapeHtml(p.name)} 正在決定建造哪一棟建築…`
+            : `請在<strong>左邊校園地圖</strong>點擊一塊發亮的建築空地！<br><span style="color:#b45309;font-size:0.86rem;">小秘訣：建造 ⭐ 特別建築可召喚守護天使加血喔！</span>`}
+        </div>
+      `;
+      return;
+    }
+
+    if (State.phase === 'MONSTER_INTRO') {
+      els.stageTitle.textContent = '👾 怪獸突襲！';
+      els.stageBody.innerHTML = `${turnPillHtml}<div class="stage-instruction">小心！有數學怪獸攔住去路了！</div>`;
+      return;
+    }
+
+    if (State.phase === 'ANGEL_BLESSING') {
+      els.stageTitle.textContent = '😇 天使降臨！';
+      els.stageBody.innerHTML = `${turnPillHtml}<div class="stage-instruction">✨ 特別建築完工，守護天使送上祝福！</div>`;
+      return;
+    }
+
+    if (State.phase === 'GAME_OVER') {
+      els.stageTitle.textContent = '🏆 重建完成！';
+      els.stageBody.innerHTML = `<div style="font-size:2.8rem;">🎉🏫🎊</div><div class="stage-instruction">浸信會呂明才小學 45周年校園已經煥然一新！</div><button class="action-btn gold" id="reopenVictoryBtn" type="button">🏆 查看頒獎台</button>`;
+      const rb = document.getElementById('reopenVictoryBtn');
+      if (rb) rb.addEventListener('click', () => els.victoryModal.classList.remove('hidden'));
+    }
+  }
+
+  function renderKeypad() {
+    const keys = ['7', '8', '9', '4', '5', '6', '1', '2', '3', 'CLEAR', '0', 'SUBMIT'];
+    return `<div class="keypad">${keys.map(k => {
+      if (k === 'CLEAR') return `<button class="key-btn clear" type="button" data-key="CLEAR">清除</button>`;
+      if (k === 'SUBMIT') return `<button class="key-btn submit" type="button" data-key="SUBMIT">確定 ✓</button>`;
+      return `<button class="key-btn" type="button" data-key="${k}">${k}</button>`;
+    }).join('')}</div>`;
+  }
+
+  function bindKeypad() {
+    els.stageBody.querySelectorAll('.key-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const k = btn.dataset.key;
+        if (k === 'CLEAR') {
+          Sound.click();
+          State.inputBuffer = '';
+          const d = document.getElementById('ansDisplay');
+          if (d) d.textContent = '?';
+        } else if (k === 'SUBMIT') {
+          submitArithmeticAnswer();
+        } else {
+          if (State.inputBuffer.length < 3) {
+            Sound.click();
+            State.inputBuffer += k;
+            const d = document.getElementById('ansDisplay');
+            if (d) d.textContent = State.inputBuffer;
+          }
+        }
+      });
+    });
+  }
+
+  /* =========================================================
+   * 16. GLOBAL EVENTS (Keyboard, Sound, Rules, Restart)
+   * ========================================================= */
+  window.addEventListener('keydown', e => {
+    if (State.phase !== 'WAIT_ANSWER' || currentPlayer()?.isBot || State.busy) return;
+    if (/^[0-9]$/.test(e.key)) {
+      if (State.inputBuffer.length < 3) {
+        Sound.click();
+        State.inputBuffer += e.key;
+        const d = document.getElementById('ansDisplay');
+        if (d) d.textContent = State.inputBuffer;
+      }
+    } else if (e.key === 'Backspace') {
+      State.inputBuffer = State.inputBuffer.slice(0, -1);
+      const d = document.getElementById('ansDisplay');
+      if (d) d.textContent = State.inputBuffer || '?';
+    } else if (e.key === 'Enter') {
+      submitArithmeticAnswer();
+    }
+  });
+
+  els.hintToggleBtn.addEventListener('click', () => {
+    Sound.click();
+    State.showHint = !State.showHint;
+    renderStage();
+  });
+
+  els.soundToggleBtn.addEventListener('click', () => {
+    const on = Sound.toggle();
+    els.soundToggleBtn.textContent = on ? '🔊 音效開' : '🔇 靜音';
+    if (on) Sound.click();
+  });
+
+  els.rulesBtn.addEventListener('click', () => {
+    Sound.click();
+    els.rulesModal.classList.remove('hidden');
+  });
+  els.rulesCloseBtn.addEventListener('click', () => {
+    Sound.click();
+    els.rulesModal.classList.add('hidden');
+  });
+  els.rulesModal.addEventListener('click', e => {
+    if (e.target === els.rulesModal) els.rulesModal.classList.add('hidden');
+  });
+
+  els.restartBtn.addEventListener('click', () => {
+    Sound.click();
+    resetToSetup();
+  });
+  els.playAgainBtn.addEventListener('click', () => {
+    Sound.click();
+    resetToSetup();
+  });
+
+  // Initial render
+  renderSetupPlayers();
+
+  // Expose minimal read-only handle for automated verification if needed
+  window.__BLMCPS_DEBUG__ = { MONSTER_BANK, ALL_BUILDINGS, rollArithmeticNumbers, renderClockSVG, renderRulerSVG, renderMoneySVG, State, startGame, handleMonsterAnswer, proceedToRollAfterMonster };
+})();
+</script>
+</body>
+</html>
